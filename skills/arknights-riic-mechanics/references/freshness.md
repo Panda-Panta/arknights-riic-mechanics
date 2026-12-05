@@ -2,6 +2,15 @@
 
 技能包是固定离线快照。发布或导入前执行联网检查，确认 GameData、明日方舟工具箱、相关 PRTS 页面及 Mower alpha 当前状态。日后仍可离线查询，但离线校验不会把快照标为最新。
 
+## 用同级 ArknightsUnpacker 查询最新干员
+
+1. 从计算器所在的主工程目录向上一级，在同一个 `Arknights` 文件夹中找到 `ArknightsUnpacker`。如当前在临时检出或 worktree 中，从原始工程定位。使用该解包器的 `.venv/Scripts/python.exe` 和已安装的国服 PC 游戏。
+2. 有 `arknights-riic-live-data` skill 时，使用其中的 `scripts/extract-unpacker-riic.py`，传入实际的 `--unpacker-root`、`--game-root` 和新的 `--output` 目录。检查 `extraction-receipt.json` 的成功状态、五表齐全、空诊断，以及 `normalization-receipt.json` 的空诊断和文件哈希。没有该辅助 skill 时，可在同级解包器重新解析当前游戏核心数据，通过干员资料的「后勤」章节查询各阶段。
+3. 对已验证的新导出运行 `scripts/query-unpacker-riic.py <导出目录> <国服代号>`。按练度查询可追加 `--phase 2 --level 1 --room TRADING`。用稳定 ID 对照前一版完整目录，核查新增、移除、旧技能及递归术语的变化。
+4. 记录 `data_version.txt` 的 `VersionControl`、本机资源版本和解包器版本。核对同版本固定公开镜像、工具箱和新增干员 PRTS 后勤资料。版本不同或缺表时分别说明本机和公开来源可证实的范围。本机 v080 的字段及 SHA-256 见[本机核对记录](unpacker-source-manifest.json)。
+
+## 检查公开来源
+
 从技能目录执行：
 
 ```text
@@ -17,7 +26,7 @@ node scripts/check-freshness.mjs --output freshness-check.json
 |---|---|---|
 |GameData|查询 GitHub `master` 当前提交；提交变化时比较五份相关原文件哈希|`gamedata-source-manifest.json` 的 commit、sourceVersion 和 sources|
 |工具箱|读取 `check.json` 和对应map；比较五份基建/干员/术语资源位置及SHA-256|`logistics-update-manifest.json.toolbox` 的版本、map和resources|
-|PRTS|查询本轮九名干员与回收站的当前页面revision|`logistics-update-manifest.json.prts` 与 `prtsRecycle` 的固定修订及响应哈希|
+|PRTS|查询来源清单中干员与回收站的当前页面修订|`logistics-update-manifest.json.prts` 与 `prtsRecycle` 的固定修订及响应哈希|
 |Mower回收/QR|查询 `alpha` 当前提交；提交变化时比较此次回收站/收取/QR相关文件SHA-256|`logistics-update-manifest.json.mowerRecycle` 的提交、范围与文件清单|
 |Mower新版计划|独立核对组绑定与高级设置schema/执行片段，保留基础调度原有来源|`mower-plan-source-manifest.json` 的提交、范围与文件清单|
 |PRTS联动边界|额外核对承曦格雷伊和歌蕾蒂娅页面revision|`mower-plan-source-manifest.json.prts` 的固定修订与响应哈希|
@@ -34,6 +43,8 @@ PRTS页面修订改变可能只涉及战斗资料，Mower新提交也可能不�
 导入动作应在这次 `current` 检查后进行；不要长期复用旧检查作为未来导入的凭据。脚本输出会列明PRTS核对范围，仅覆盖来源清单列出的页面，不意味着全站全部后勤页面都重新校验。源数据收录、可执行算法和真实游戏/agent运行依然是三个独立证据层。
 
 2026-10-14本轮固定规则更新保留了已有离线快照：工具箱map及character资源推进，其他四份列出资源哈希相同；原Mower回收固定来源的两个整体文件也已推进，故整体状态为stale。GameData、六个PRTS页面和新版计划固定来源仍匹配。保留这些差异，不以本次规则/PR核验宣称整个快照最新，也不自动替换未经机制审查的数据。
+
+2026-12-06 的检查确认国服 PC 与公开 GameData 版本均为 80.0.0，工具箱五份资源及来源清单中的十二名干员页面匹配。旧的三个 PRTS 页面已更新。回收站修订 `448621` 的容量、耗时和提效数值一致，承曦格雷伊 `446420` 与歌蕾蒂娅 `446468` 的五条后勤阶段均与 v080 表一致。Mower alpha 已推进至 `8cc6270821a8709836bf06a45cd258ed53ce03da`。回收说明由 `implemented` 迁至 `archived` 且内容变化，旧 URL 返回 404，部分排班源码已变化。计算器继续标注各自验证过的 Mower 版本，三名新干员的技能按本机国服数据计算。
 
 ## 离线使用
 

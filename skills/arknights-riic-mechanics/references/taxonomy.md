@@ -23,7 +23,7 @@
 |ursus|乌萨斯|victoria|维多利亚|
 |yan|炎国|||
 
-这些是当前 438 份基建档案中实际出现的 19 项。需要成员名单时，从 `catalog.json.operators` 按 `nationId` 查询，不把未出现在快照中的世界观地区自动加入计算。v079 新增塔露拉、冻河、国度、奥尔佳属于 `ursus`，行铃属于 `minos`，镜匠属于 `rhodes`；这只是档案身份，具体基建成员仍按该技能引用术语判断。
+当前 441 份基建档案中有 19 个国家或地区。可从 `catalog.json.operators` 按 `nationId` 查询成员。v080 的莫菲丝、初旬、罗兰均为 `victoria`，无 `groupId` 或 `teamId`。v079 的塔露拉、冻河、国度、奥尔佳属于 `ursus`，行铃属于 `minos`，镜匠属于 `rhodes`。具体技能点名的成员以该技能引用的术语为准。
 
 ### 组织或派系（`groupId`）
 

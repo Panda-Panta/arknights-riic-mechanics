@@ -1,6 +1,10 @@
 # 明日方舟基建机制 Agent Skill
 
-独立的后勤技能资料与机制核验工具，按 [Agent Skills 规范](https://agentskills.io/specification) 打包。当前固定国服 GameData v079 / 79.0.0，收录438名干员、778个buff定义、944条阶段技能、770条独立槽最高阶段技能及82条术语。数据收录、软件规则实现和真实游戏证据分别说明。
+独立的后勤技能资料与机制核验工具。国服 v080 / 80.0.0 目录收录 441 名干员、785 个 buff 定义、951 条解锁阶段、774 个独立技能槽及 83 条术语。
+
+## 2026-12-06 三名新干员
+
+新增莫菲丝、初旬、罗兰的完整技能。可通过计算器同级的 ArknightsUnpacker 读取当前安装的国服 PC 游戏，再与固定公开来源核对。离线检索支持查看爱丽丝提供梦境、莫菲丝精二在贸易站受益的双向关系。[本机查询步骤](skills/arknights-riic-mechanics/references/freshness.md) · [数值与阶段](skills/arknights-riic-mechanics/references/new-operators-v080.md)。
 
 ## 2026-11-05 六名新干员
 
@@ -53,7 +57,7 @@ node skills/arknights-riic-mechanics/scripts/query.mjs 克莱门莎 --phase 2 --
 
 ## 维护和来源
 
-技能入口为 [SKILL.md](skills/arknights-riic-mechanics/SKILL.md)，数据及来源哈希在 [gamedata-source-manifest.json](skills/arknights-riic-mechanics/references/gamedata-source-manifest.json) 和 [logistics-update-manifest.json](skills/arknights-riic-mechanics/references/logistics-update-manifest.json)。工具箱交叉核验覆盖全部438人944条阶段；PRTS固定九名干员的23条技能阶段及回收站说明；Mower回收站、待办收取与14 QR契约保留原来源；新版计划等契约另固定来源，见[mower-plan-source-manifest.json](skills/arknights-riic-mechanics/references/mower-plan-source-manifest.json)。本次数据更新不声明整个调度器与最新版等价。
+工具箱交叉核验覆盖全部 441 人的 951 条阶段。PRTS 另核对十二名干员的三十条阶段，并复核回收站参数。Mower 回收、收取及排班格式沿用各自注明的来源。[技能入口](skills/arknights-riic-mechanics/SKILL.md) · [本机解包证据](skills/arknights-riic-mechanics/references/unpacker-source-manifest.json) · [公开来源](skills/arknights-riic-mechanics/references/logistics-update-manifest.json) · [Mower 排班来源](skills/arknights-riic-mechanics/references/mower-plan-source-manifest.json)。
 
 更新资料或规则后，执行阶段和联动核验，更新相应说明，运行 `node skills/arknights-riic-mechanics/scripts/validate.mjs --write-manifest` 重建包清单，再运行无参数验证和联网检查。清单检测文件损坏及遗漏，并非数字签名。发布前保留真实测试结果和明确未实现/未实测项。
 

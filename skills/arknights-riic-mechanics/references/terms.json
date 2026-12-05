@@ -1,8 +1,8 @@
 {
-  "sourcePath": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/gamedata_const.json",
-  "dataVersion": "79.0.0",
-  "sourceSha256": "6d0cddc5153b4b43c9cddd829b3c075da109f246b0229398a97bcca03db08109",
-  "sourceCommit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+  "sourcePath": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/gamedata_const.json",
+  "dataVersion": "80.0.0",
+  "sourceSha256": "5d949a4fc9bafe845482ec3a4009fd5df0b745470bcb3f8d24132827ee17bc0f",
+  "sourceCommit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
   "terms": {
     "cc.bd_A_1": {
       "termId": "cc.bd_A_1",
@@ -77,12 +77,17 @@
     "cc.bd_a1_a2": {
       "termId": "cc.bd_a1_a2",
       "termName": "梦境",
-      "description": "可影响<$cc.bd_a1><@cc.rem>感知信息</></>相关变量\n由以下干员的基建技能提供\n爱丽丝"
+      "description": "可影响<$cc.bd_a1><@cc.rem>感知信息</></>相关变量\n可影响<$cc.bd_morpheus_1><@cc.rem>去吧！卡尔顿们</></>相关技能\n由以下干员的基建技能提供\n爱丽丝"
     },
     "cc.bd_a1_a3": {
       "termId": "cc.bd_a1_a3",
       "termName": "小节",
       "description": "可影响<$cc.bd_a1><@cc.rem>感知信息</></>相关变量\n由以下干员的基建技能提供\n车尔尼"
+    },
+    "cc.bd_morpheus_1": {
+      "termId": "cc.bd_morpheus_1",
+      "termName": "去吧！卡尔顿们",
+      "description": "拥有该基建技能的干员\n莫菲丝"
     },
     "cc.bd.costdrop": {
       "termId": "cc.bd.costdrop",

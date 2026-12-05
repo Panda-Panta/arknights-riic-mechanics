@@ -28,6 +28,29 @@ export function packageManifest(root = skillRoot) {
   return { schemaVersion: 1, algorithm: 'SHA-256', packageSha256: hash(JSON.stringify(files)), files }
 }
 
+export function validateUnpackerSource(pc, source, counts) {
+  assert(pc.schemaVersion === 1 && pc.provider === 'ArknightsUnpacker', 'Invalid Unpacker provenance')
+  assert(pc.mirror?.commit === source.commit, 'Mixed Unpacker mirror commit')
+  if (pc.status === 'unverified') {
+    assert(pc.sourceVersion === source.sourceVersion, 'Mixed unverified Unpacker version')
+    assert(!['tables', 'checkedAt', 'localGame', 'verification', 'receiptSha256'].some(key => Object.hasOwn(pc, key)),
+      'Unverified Unpacker status contains earlier verification evidence')
+    return
+  }
+  assert(pc.status === 'verified' && /^[a-f0-9]{64}$/.test(pc.receiptSha256), 'Missing verified Unpacker receipt')
+  const version = /VersionControl:([^\s]+)/.exec(source.sourceVersion)?.[1]
+  assert(version && pc.localGame?.sourceVersion === source.sourceVersion && pc.localGame.dataVersion === version,
+    'Mixed Unpacker data version')
+  const names = ['building_data', 'character_table', 'gamedata_const', 'item_table', 'data_version']
+  assert(Object.keys(pc.tables ?? {}).length === names.length, 'Incorrect Unpacker table count')
+  for (const name of names) {
+    const filename = name + (name === 'data_version' ? '.txt' : '.json')
+    const expected = source.sources[filename]?.sha256
+    assert(expected && pc.tables[name]?.mirrorSha256 === expected, 'Mixed Unpacker mirror hash: ' + filename)
+  }
+  for (const [key, count] of Object.entries(counts)) assert(pc.verification?.[key] === count, 'Mixed Unpacker count: ' + key)
+}
+
 export function validateSkill(root = skillRoot, { verifyManifest = true } = {}) {
   root = path.resolve(root)
   const entry = fs.readFileSync(path.join(root, 'SKILL.md'), 'utf8').replaceAll('\r\n', '\n')
@@ -77,6 +100,13 @@ export function validateSkill(root = skillRoot, { verifyManifest = true } = {}) 
   assert(catalog.manifest.sourceCommit === source.commit && decoded.metadata.sourceCommit === source.commit && terms.sourceCommit === source.commit && update.gameData.commit === source.commit, 'Mixed source commits in package')
   const versionControl = /VersionControl:([^\s]+)/.exec(source.sourceVersion)?.[1]
   assert(catalog.manifest.sourceVersion === source.sourceVersion && decoded.metadata.sourceVersion === source.sourceVersion && terms.dataVersion === versionControl && update.gameData.version === versionControl, 'Mixed GameData versions in package')
+  const unpackerPath = 'references/unpacker-source-manifest.json'
+  if (files.includes(unpackerPath)) {
+    const rooms = ['CONTROL', 'POWER', 'MANUFACTURE', 'TRADING', 'DORMITORY', 'MEETING', 'HIRE', 'WORKSHOP', 'TRAINING', 'RECYCLE']
+    validateUnpackerSource(json(root, unpackerPath), source, { ...counts, itemNames: Object.keys(catalog.itemNames).length,
+      workshopFormulas: Object.keys(catalog.building.workshopFormulas).length,
+      roomLevels: rooms.reduce((sum, name) => sum + catalog.building.rooms[name].phases.length, 0) })
+  }
   assert(catalog.manifest.operatorCount === counts.operators && catalog.manifest.skillStageCount === counts.skillStages && catalog.manifest.highestSkillCount === counts.highestSkills && catalog.manifest.buffDefinitionCount === counts.buffDefinitions, 'Catalog metadata count mismatch')
   assert(Object.keys(decoded.operators).length === counts.operators && decoded.metadata.skillStageCount === counts.skillStages, 'Decoded catalog is incomplete')
   for (const [filename, evidence] of Object.entries(source.sources)) assert(catalog.manifest.sources[filename]?.sha256 === evidence.sha256 && /^[a-f0-9]{64}$/.test(evidence.sha256) && evidence.url.includes(`/${source.commit}/`), `Inconsistent pinned source: ${filename}`)
