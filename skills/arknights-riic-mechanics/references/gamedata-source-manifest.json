@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-05T05:26:29.219473+00:00",
+  "generatedAt": "2026-12-05T18:39:38.637Z",
   "repository": "https://github.com/Kengxxiao/ArknightsGameData",
-  "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+  "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
   "locale": "zh_CN",
-  "sourceVersion": "Stream://torappu-data/v079/rel79.0\nChange:127206 on 2026/10/28\nVersionControl:79.0.0",
+  "sourceVersion": "Stream://torappu-data/v080/rel80.0\nChange:129750 on 2026/11/27\nVersionControl:80.0.0",
   "sources": {
     "building_data.json": {
-      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/building_data.json",
-      "sha256": "8092fc04f331b579cea088b6d8d21cc3c9af5e73823c971ba815fc5df48a99c7"
+      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/building_data.json",
+      "sha256": "1dec5fdf023274c5a80f9c4ddacb1af755b1f3f1bda564d784d736ecbdd3ab2b"
     },
     "character_table.json": {
-      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/character_table.json",
-      "sha256": "6a61f54802ee194dbb21968976eb99e2a4050e38928bd24bd2b770479076cea1"
-    },
-    "data_version.txt": {
-      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/data_version.txt",
-      "sha256": "15c3f0a4ebb9ca1bad93bff853f74939c4ca5ad8c766c740b5070bf32bb59df6"
+      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/character_table.json",
+      "sha256": "2da6efabc403692b2d1275071323b5e3c96173a24df42de6ff3da38a36f099af"
     },
     "gamedata_const.json": {
-      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/gamedata_const.json",
-      "sha256": "6d0cddc5153b4b43c9cddd829b3c075da109f246b0229398a97bcca03db08109"
+      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/gamedata_const.json",
+      "sha256": "5d949a4fc9bafe845482ec3a4009fd5df0b745470bcb3f8d24132827ee17bc0f"
     },
     "item_table.json": {
-      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/item_table.json",
-      "sha256": "5fc6024508da7c5a5743af5cce69da25c42324aa468458533214d041b3a26ce8"
+      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/item_table.json",
+      "sha256": "0aa8028f281af93674e2dbe5bf47ed7ede74d92ed5fd3e7c92e6f9b343bc1707"
+    },
+    "data_version.txt": {
+      "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/data_version.txt",
+      "sha256": "53ea696de42ae76f161d4575016d047d491bbc4637e90a8c4b8627e57962cf1b"
     }
   },
   "counts": {
-    "operators": 438,
-    "buffDefinitions": 778,
-    "highestSkills": 770,
-    "skillStages": 944,
-    "terms": 82
+    "operators": 441,
+    "buffDefinitions": 785,
+    "highestSkills": 774,
+    "skillStages": 951,
+    "terms": 83
   },
   "evidenceType": "Pinned extracted GameData, cross-checked with Toolbox and new operator PRTS pages; numeric regressions are separate from live-game verification."
 }

@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-05T05:26:29.219473+00:00",
-    "sourceVersion": "Stream://torappu-data/v079/rel79.0\nChange:127206 on 2026/10/28\nVersionControl:79.0.0",
-    "sourceCommit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
-    "operatorCount": 438,
-    "skillStageCount": 944,
+    "generatedAt": "2026-12-05T18:39:38.637Z",
+    "sourceVersion": "Stream://torappu-data/v080/rel80.0\nChange:129750 on 2026/11/27\nVersionControl:80.0.0",
+    "sourceCommit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
+    "operatorCount": 441,
+    "skillStageCount": 951,
     "sourceManifest": "gamedata-source-manifest.json",
     "terms": "terms.json",
     "description": "Display projection of catalog.json. Term membership overrides roster affiliations for the corresponding skill. All stages are shown; select one unlocked version per slot before calculation."
@@ -319,12 +319,12 @@
           "description": "进驻贸易站时，订单获取效率+5%，且订单上限+2，同时每有1个木天蓼，则订单获取效率+3%",
           "synergy": null,
           "skillIcon": "bskill_tra_spd&limit_felyne",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_felyne"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -341,16 +341,16 @@
           "description": "进驻制造站时，仓库容量上限+8，生产力+5%，同时每有1个木天蓼，则生产力+1%",
           "synergy": null,
           "skillIcon": "bskill_man_spd&limit_felyne",
+          "termReferences": [
+            "cc.bd_felyne"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_felyne"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -577,12 +577,12 @@
           "description": "进驻发电站时，如果其他拉特兰干员进驻在发电站，则无人机充能速度+5%",
           "synergy": null,
           "skillIcon": "bskill_power_rec_spd_ext&faction",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.laterano"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -649,12 +649,12 @@
             ]
           },
           "skillIcon": "bskill_power_rec_spd_ext&tag",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.op"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -697,13 +697,13 @@
             ]
           },
           "skillIcon": "bskill_dorm_buddy",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.mh",
             "cc.tag.mh2"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -2350,12 +2350,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_token_p_spd",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.op"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -2877,16 +2877,16 @@
           "description": "进驻制造站时，生产力+30%，自身每有4点心情落差，生产力-5%",
           "synergy": null,
           "skillIcon": "bskill_man_spd_reduce",
+          "termReferences": [
+            "cc.bd.costdrop"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd.costdrop"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -2903,16 +2903,16 @@
           "description": "进驻制造站时，当自身心情落差大于12时，生产力+10%，仓库容量+6",
           "synergy": null,
           "skillIcon": "bskill_man_spd_add&cost",
+          "termReferences": [
+            "cc.bd.costdrop"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd.costdrop"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -4211,12 +4211,12 @@
           "description": "进驻贸易站时，当前贸易站内其他干员提供的每10%订单获取效率使订单上限-1（订单最少为1），同时每有1笔订单就+4%订单获取效率（与部分技能有特殊叠加规则）",
           "synergy": null,
           "skillIcon": "bskill_tra_limit_count",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.t.strong2"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -4848,16 +4848,16 @@
           "description": "进驻制造站时，当前制造站内干员根据自身提升的仓库容量提供一定的生产力。提升16格以下的，每格仓库容量提供1%生产力；提升大于16格的，每格仓库容量提供3%生产力（无法与回收利用叠加，且优先生效）",
           "synergy": null,
           "skillIcon": "bskill_man_spd_variable31",
+          "termReferences": [
+            "cc.m.var1"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.m.var1"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -6241,16 +6241,16 @@
           "description": "进驻制造站时，当前制造站内每个A1小队干员为自身+10%的生产力",
           "synergy": null,
           "skillIcon": "bskill_man_A1",
+          "termReferences": [
+            "cc.g.A1"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.g.A1"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -6701,12 +6701,12 @@
           "description": "进驻贸易站时，每1点魔物料理+1%订单效率",
           "synergy": null,
           "skillIcon": "bskill_tra_spd_bd_dungeon",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_dungeon"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -6754,12 +6754,12 @@
             ]
           },
           "skillIcon": "bskill_meet_spd&blacksteel1",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.bs"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 1,
@@ -6792,12 +6792,12 @@
             ]
           },
           "skillIcon": "bskill_meet_spd&blacksteel2",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.bs"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -6981,16 +6981,16 @@
           "description": "进驻制造站时，当前制造站内每个金属工艺类技能为自身+5%的生产力",
           "synergy": null,
           "skillIcon": "bskill_man_skill_spd3",
+          "termReferences": [
+            "cc.sk.manu4"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.sk.manu4"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -7035,6 +7035,9 @@
             ]
           },
           "skillIcon": "bskill_train_defense",
+          "termReferences": [
+            "cc.g.Defence"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "PIONEER",
@@ -7046,10 +7049,7 @@
             "SUPPORT",
             "SPECIAL"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.g.Defence"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -7136,12 +7136,12 @@
             ]
           },
           "skillIcon": "bskill_meet_spd&ussg1",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.ussg"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -7364,12 +7364,12 @@
             ]
           },
           "skillIcon": "bskill_dorm_toone1",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.glasgow"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -7403,12 +7403,12 @@
             ]
           },
           "skillIcon": "bskill_tra_par1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.glasgow"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -7460,12 +7460,12 @@
           "description": "进驻会客室时，每拥有1点魔物料理，线索搜集速度额外提升2%",
           "synergy": null,
           "skillIcon": "bskill_meet_bd_dungeon",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_dungeon"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -7869,12 +7869,12 @@
           "description": "进驻贸易站时，贸易站内全体干员每小时心情消耗-0.1，每有10点人间烟火，则额外-0.01",
           "synergy": null,
           "skillIcon": "bskill_tra_bd_cost1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_b1"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 1,
@@ -7891,12 +7891,12 @@
           "description": "进驻贸易站时，贸易站内全体干员每小时心情消耗-0.1，每有10点人间烟火，则额外-0.02",
           "synergy": null,
           "skillIcon": "bskill_tra_bd_cost2",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_b1"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -8000,12 +8000,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_r6",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.R6"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -8038,13 +8038,13 @@
             ]
           },
           "skillIcon": "bskill_ctrl_tachanka",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.ussg",
             "cc.bd_tachanka"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -8203,6 +8203,9 @@
             ]
           },
           "skillIcon": "bskill_train_attack",
+          "termReferences": [
+            "cc.g.Attack"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "PIONEER",
@@ -8214,10 +8217,7 @@
             "SUPPORT",
             "SPECIAL"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.g.Attack"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -8234,16 +8234,16 @@
           "description": "进驻制造站时，生产力+20%，每有1瓶乌萨斯特饮，则仓库容量上限+2",
           "synergy": null,
           "skillIcon": "bskill_man_fuze",
+          "termReferences": [
+            "cc.bd_tachanka"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_tachanka"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -8288,13 +8288,13 @@
             ]
           },
           "skillIcon": "bskill_ctrl_c_minos",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.minos",
             "cc.g.sargon"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 1,
@@ -8324,13 +8324,13 @@
             ]
           },
           "skillIcon": "bskill_ctrl_c_minos2",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.minos",
             "cc.g.sargon"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -8546,13 +8546,13 @@
             ]
           },
           "skillIcon": "bskill_ctrl_felyne",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.mh",
             "cc.bd_felyne"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -8580,12 +8580,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_token_t_spd",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.mh"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -8690,13 +8690,13 @@
             ]
           },
           "skillIcon": "bskill_man_skill_change",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 4,
           "termReferences": [
             "cc.sk.manu2",
             "cc.sk.manu3"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 4
         },
         {
           "slot": 2,
@@ -8939,12 +8939,12 @@
           "description": "进驻控制中枢时，热情值+10；会客室线索搜集速度提升+5%（同种效果取最高）",
           "synergy": null,
           "skillIcon": "bskill_ctrl_meet_amoris1",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_mujica"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -9389,12 +9389,12 @@
           "description": "进驻控制中枢时，控制中枢内每个异格干员可使控制中枢内所有干员的心情每小时恢复+0.05",
           "synergy": null,
           "skillIcon": "bskill_ctrl_sp",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.sp"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -9621,13 +9621,13 @@
           "description": "进驻制造站时，每5点人间烟火转化为1点巫术结晶",
           "synergy": null,
           "skillIcon": "bskill_man_bd1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 4,
           "termReferences": [
             "cc.bd_b1",
             "cc.bd_C"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 4
         },
         {
           "slot": 2,
@@ -9644,16 +9644,16 @@
           "description": "进驻制造站时，每1点巫术结晶+1%生产力",
           "synergy": null,
           "skillIcon": "bskill_man_spd_bd5",
+          "termReferences": [
+            "cc.bd_C"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_C"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -9670,16 +9670,16 @@
           "description": "进驻制造站时，每1点巫术结晶+2%生产力",
           "synergy": null,
           "skillIcon": "bskill_man_spd_bd6",
+          "termReferences": [
+            "cc.bd_C"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_C"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -10151,12 +10151,12 @@
             "factions": []
           },
           "skillIcon": "bskill_dorm_single_tomimi",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.gvial"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -10560,12 +10560,12 @@
           "description": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.55（同种效果取最高），如果目标是萨米干员，则恢复效果额外+0.45",
           "synergy": null,
           "skillIcon": "bskill_dorm_single_sami",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.sm"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -10582,6 +10582,9 @@
           "description": "进驻训练室协助位时，基建内（不包含副手及活动室使用者）每名萨米干员为当前干员的专精技能训练速度+10%（最多生效3名）",
           "synergy": null,
           "skillIcon": "bskill_train_sami",
+          "termReferences": [
+            "cc.g.sm"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "PIONEER",
@@ -10593,10 +10596,7 @@
             "SUPPORT",
             "SPECIAL"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.g.sm"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -10762,14 +10762,30 @@
           "buffColor": "#21cdcb",
           "textColor": "#ffffff",
           "description": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.1（同种效果取最高），同时当前宿舍每级提供1层梦境",
-          "synergy": null,
+          "synergy": {
+            "operators": [
+              "莫菲丝"
+            ],
+            "factions": [],
+            "resources": [
+              {
+                "name": "梦境",
+                "providers": [
+                  "爱丽丝"
+                ],
+                "beneficiaries": [
+                  "莫菲丝"
+                ]
+              }
+            ]
+          },
           "skillIcon": "bskill_dorm_all&bd_n1_n2",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_a1_a2"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -10786,13 +10802,13 @@
           "description": "进驻宿舍时，每1层梦境转化为1点感知信息",
           "synergy": null,
           "skillIcon": "bskill_dorm_all&bd_n1",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_a1_a2",
             "cc.bd_a1"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -10894,12 +10910,12 @@
             ]
           },
           "skillIcon": "bskill_hire_spd&glasgow",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.glasgow"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -10931,12 +10947,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_g_limit&spd",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.glasgow"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -10968,12 +10984,12 @@
           "description": "进驻控制中枢时，控制中枢内每个异格干员可使控制中枢内所有干员的心情每小时恢复+0.05",
           "synergy": null,
           "skillIcon": "bskill_ctrl_sp",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.sp"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -11304,12 +11320,12 @@
           "description": "进驻制造站时，基建内除活动室外每间设施每级+1个工程机器人，上限64个",
           "synergy": null,
           "skillIcon": "bskill_man_constrLv",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 4,
           "termReferences": [
             "cc.bd_malist"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 4
         },
         {
           "slot": 2,
@@ -11326,16 +11342,16 @@
           "description": "进驻制造站时，每16个工程机器人+5%生产力",
           "synergy": null,
           "skillIcon": "bskill_man_spd_bd3",
+          "termReferences": [
+            "cc.bd_malist"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_malist"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -11352,16 +11368,16 @@
           "description": "进驻制造站时，每8个工程机器人+5%生产力",
           "synergy": null,
           "skillIcon": "bskill_man_spd_bd4",
+          "termReferences": [
+            "cc.bd_malist"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_malist"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -12189,12 +12205,12 @@
           "description": "进驻人力办公室时，人脉资源的联络速度+20%，同时每个招募位（不包含初始招募位）+10点记忆碎片",
           "synergy": null,
           "skillIcon": "bskill_hire_spd_bd_n1_n1",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_a1_a1"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -12211,13 +12227,13 @@
           "description": "进驻人力办公室时，每1点记忆碎片转化为1点感知信息，心情耗尽时清空所有记忆碎片和自身累积的感知信息",
           "synergy": null,
           "skillIcon": "bskill_hire_spd_memento",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_a1_a1",
             "cc.bd_a1"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -12308,12 +12324,12 @@
           "description": "进驻贸易站时，订单获取效率+5%，每有4条赤金生产线，则当前贸易站订单获取效率额外+15%",
           "synergy": null,
           "skillIcon": "bskill_tra_flow_gs1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.t.flow_gold"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 1,
@@ -12330,12 +12346,12 @@
           "description": "进驻贸易站时，订单获取效率+5%，每有2条赤金生产线，则当前贸易站订单获取效率额外+15%",
           "synergy": null,
           "skillIcon": "bskill_tra_flow_gs2",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.t.flow_gold"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -12407,12 +12423,12 @@
           "description": "进驻人力办公室时，每个招募位（不包含初始招募位）+10点人间烟火",
           "synergy": null,
           "skillIcon": "bskill_hire_spd_bd_n2",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_b1"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -12578,12 +12594,12 @@
           "description": "进驻控制中枢时，控制中枢内每个异格干员可使控制中枢内所有干员的心情每小时恢复+0.05",
           "synergy": null,
           "skillIcon": "bskill_ctrl_sp",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.sp"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -12658,6 +12674,61 @@
           "synergy": null,
           "skillIcon": "bskill_dorm_all_tired",
           "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0,
+          "termReferences": []
+        }
+      ],
+      "isAlter": false
+    },
+    "初旬": {
+      "name": "初旬",
+      "appellation": "Renature",
+      "rarity": 5,
+      "profession": "医疗",
+      "pinyin": "chuxun",
+      "pinyinInitial": "cx",
+      "sourceId": "char_4241_renatu",
+      "nationId": "victoria",
+      "groupId": null,
+      "teamId": null,
+      "skills": [
+        {
+          "slot": 1,
+          "buffId": "hire_spd_cost[240]",
+          "buffName": "社会化训练·α",
+          "room": "人力办公室",
+          "roomCode": "HIRE",
+          "phase": "初始",
+          "level": 1,
+          "unlockDesc": "初始",
+          "efficiency": 30,
+          "buffColor": "#565656",
+          "textColor": "#ffffff",
+          "description": "进驻人力办公室时，人脉资源的联络速度+30%，心情每小时消耗+1",
+          "synergy": null,
+          "skillIcon": "bskill_hire_skgoat3",
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0,
+          "termReferences": []
+        },
+        {
+          "slot": 1,
+          "buffId": "hire_spd_cost[250]",
+          "buffName": "社会化训练·β",
+          "room": "人力办公室",
+          "roomCode": "HIRE",
+          "phase": "精英2",
+          "level": 1,
+          "unlockDesc": "精英2",
+          "efficiency": 45,
+          "buffColor": "#565656",
+          "textColor": "#ffffff",
+          "description": "进驻人力办公室时，人脉资源的联络速度+45%，心情每小时消耗+1",
+          "synergy": null,
+          "skillIcon": "bskill_hire_skgoat4",
+          "buffCategory": "FUNCTION",
           "targets": [],
           "targetGroupSortId": 0,
           "termReferences": []
@@ -12929,12 +13000,12 @@
             ]
           },
           "skillIcon": "bskill_ord_spd&tag2",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.sui"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -13059,12 +13130,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_lda_add",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.lda"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -13136,12 +13207,12 @@
           "description": "进驻人力办公室时，每个招募位（不包含初始招募位）+15点无声共鸣",
           "synergy": null,
           "skillIcon": "bskill_hire_bd_B",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_B"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -13188,12 +13259,12 @@
             ]
           },
           "skillIcon": "bskill_dorm_senshi",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.dungeon"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -13210,12 +13281,12 @@
           "description": "进驻宿舍时，当前宿舍每级提供1层魔物料理",
           "synergy": null,
           "skillIcon": "bskill_dorm_bd_dungeon",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_dungeon"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -13436,12 +13507,12 @@
           "description": "进驻贸易站时，宿舍内每有1名干员则人间烟火+1，同时每有1点人间烟火，则订单获取效率+1%",
           "synergy": null,
           "skillIcon": "bskill_tra_bd_n2",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_b1"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -14006,12 +14077,12 @@
           "description": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.65（同种效果取最高），同时当前宿舍每级提供1个小节",
           "synergy": null,
           "skillIcon": "bskill_dorm_all&bd_n1_n3",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_a1_a3"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -14028,13 +14099,13 @@
           "description": "进驻宿舍时，每1个小节转化为1点感知信息",
           "synergy": null,
           "skillIcon": "bskill_dorm_all&bd_n1_2",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_a1_a3",
             "cc.bd_a1"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -14083,12 +14154,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_r6",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.R6"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -14105,13 +14176,13 @@
           "description": "进驻人力办公室时，人脉资源的联络速度+20%，每1点情报储备额外+5%联络速度，每1瓶乌萨斯特饮额外+5%联络速度",
           "synergy": null,
           "skillIcon": "bskill_hire_blitz",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_ash",
             "cc.bd_tachanka"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -15144,12 +15215,12 @@
             ]
           },
           "skillIcon": "bskill_pow_count",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.op"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -15319,6 +15390,81 @@
           "description": "进驻人力办公室时，人脉资源的联络速度+45%，心情每小时消耗+1",
           "synergy": null,
           "skillIcon": "bskill_hire_skgoat4",
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0,
+          "termReferences": []
+        }
+      ],
+      "isAlter": false
+    },
+    "罗兰": {
+      "name": "罗兰",
+      "appellation": "Roland",
+      "rarity": 5,
+      "profession": "狙击",
+      "pinyin": "luolan",
+      "pinyinInitial": "ll",
+      "sourceId": "char_4240_roland",
+      "nationId": "victoria",
+      "groupId": null,
+      "teamId": null,
+      "skills": [
+        {
+          "slot": 1,
+          "buffId": "dorm_rec_all[015]",
+          "buffName": "面面俱到",
+          "room": "宿舍",
+          "roomCode": "DORMITORY",
+          "phase": "初始",
+          "level": 1,
+          "unlockDesc": "初始",
+          "efficiency": 0,
+          "buffColor": "#21cdcb",
+          "textColor": "#ffffff",
+          "description": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.15（同种效果取最高）",
+          "synergy": null,
+          "skillIcon": "bskill_dorm_all2",
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0,
+          "termReferences": []
+        },
+        {
+          "slot": 1,
+          "buffId": "dorm_rec_all[031]",
+          "buffName": "无微不至",
+          "room": "宿舍",
+          "roomCode": "DORMITORY",
+          "phase": "精英2",
+          "level": 1,
+          "unlockDesc": "精英2",
+          "efficiency": 0,
+          "buffColor": "#21cdcb",
+          "textColor": "#ffffff",
+          "description": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.2（同种效果取最高）",
+          "synergy": null,
+          "skillIcon": "bskill_dorm_all3",
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0,
+          "termReferences": []
+        },
+        {
+          "slot": 2,
+          "buffId": "meet_spd_notOwned[005]",
+          "buffName": "茶会邀约",
+          "room": "会客室",
+          "roomCode": "MEETING",
+          "phase": "精英2",
+          "level": 1,
+          "unlockDesc": "精英2",
+          "efficiency": 0,
+          "buffColor": "#dd653f",
+          "textColor": "#ffffff",
+          "description": "进驻会客室时，更容易获得线索板上尚未拥有的线索",
+          "synergy": null,
+          "skillIcon": "bskill_meet_spdNotOwned1",
           "buffCategory": "FUNCTION",
           "targets": [],
           "targetGroupSortId": 0,
@@ -15577,14 +15723,14 @@
             ]
           },
           "skillIcon": "bskill_man_gold&blacksteel",
+          "termReferences": [
+            "cc.g.bs"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD"
           ],
-          "targetGroupSortId": 1,
-          "termReferences": [
-            "cc.g.bs"
-          ]
+          "targetGroupSortId": 1
         }
       ],
       "isAlter": false
@@ -16287,14 +16433,14 @@
             ]
           },
           "skillIcon": "bskill_man_token_spd1",
+          "termReferences": [
+            "cc.tag.op"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD"
           ],
-          "targetGroupSortId": 1,
-          "termReferences": [
-            "cc.tag.op"
-          ]
+          "targetGroupSortId": 1
         },
         {
           "slot": 1,
@@ -16326,14 +16472,14 @@
             ]
           },
           "skillIcon": "bskill_man_token_spd2",
+          "termReferences": [
+            "cc.tag.op"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD"
           ],
-          "targetGroupSortId": 1,
-          "termReferences": [
-            "cc.tag.op"
-          ]
+          "targetGroupSortId": 1
         },
         {
           "slot": 2,
@@ -16537,12 +16683,12 @@
           "description": "进驻控制中枢时，宿舍内每有1名干员，热情值+1",
           "synergy": null,
           "skillIcon": "bskill_ctrl_dorm_uika1",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_mujica"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -16654,6 +16800,9 @@
           "description": "进驻加工站时，累积40点因果必定产出一次副产品",
           "synergy": null,
           "skillIcon": "bskill_ws_bonus1",
+          "termReferences": [
+            "cc.w.ncdeer1"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "F_BUILDING",
@@ -16661,10 +16810,7 @@
             "F_SKILL",
             "F_ASC"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.w.ncdeer1"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -16681,6 +16827,9 @@
           "description": "进驻加工站时，累积80点业报必定产出一次副产品",
           "synergy": null,
           "skillIcon": "bskill_ws_bonus2",
+          "termReferences": [
+            "cc.w.ncdeer2"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "F_BUILDING",
@@ -16688,10 +16837,7 @@
             "F_SKILL",
             "F_ASC"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.w.ncdeer2"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -17368,12 +17514,12 @@
           "description": "进驻贸易站时，订单获取效率+5%，每有4条赤金生产线，则为当前贸易站额外提供2条赤金生产线",
           "synergy": null,
           "skillIcon": "bskill_tra_flow_gc1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.t.flow_gold"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 1,
@@ -17390,12 +17536,12 @@
           "description": "进驻贸易站时，订单获取效率+5%，每有2条赤金生产线，则为当前贸易站额外提供2条赤金生产线",
           "synergy": null,
           "skillIcon": "bskill_tra_flow_gc2",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.t.flow_gold"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -17427,12 +17573,12 @@
           "description": "进驻控制中枢时，热情值+10；人脉资源的联络速度+10%（同种效果取最高）",
           "synergy": null,
           "skillIcon": "bskill_ctrl_hire_tmoris",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_mujica"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -17471,12 +17617,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_t_limit&spd_tmoris",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.siracusa"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -17698,12 +17844,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_r6",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.R6"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -17720,6 +17866,10 @@
           "description": "进驻加工站加工任意类材料时，副产品的产出概率提升50%，每1点情报储备额外提升5%；如果乌萨斯特饮达到4瓶，则额外提升15%",
           "synergy": null,
           "skillIcon": "bskill_ws_frost",
+          "termReferences": [
+            "cc.bd_ash",
+            "cc.bd_tachanka"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "F_BUILDING",
@@ -17727,11 +17877,7 @@
             "F_SKILL",
             "F_ASC"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_ash",
-            "cc.bd_tachanka"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -17949,6 +18095,9 @@
             ]
           },
           "skillIcon": "bskill_train_attack",
+          "termReferences": [
+            "cc.g.Attack"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "PIONEER",
@@ -17960,10 +18109,7 @@
             "SUPPORT",
             "SPECIAL"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.g.Attack"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -17980,12 +18126,12 @@
           "description": "进驻会客室时，线索搜集速度提升5%，同时每1点情报储备额外提升5%",
           "synergy": null,
           "skillIcon": "bskill_meet_iana",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_ash"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -18017,12 +18163,12 @@
           "description": "进驻控制中枢时，热情值+20；每有8点热情值，自身心情每小时消耗+0.01，所有贸易站订单效率+1%（同种效果取最高）",
           "synergy": null,
           "skillIcon": "bskill_ctrl_trade_mortis",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_mujica"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -18403,12 +18549,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_r6",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.R6"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -18442,13 +18588,13 @@
             ]
           },
           "skillIcon": "bskill_ctrl_ash",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.R6",
             "cc.bd_ash"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -18542,12 +18688,12 @@
           "description": "进驻贸易站时，每有1条赤金生产线，则当前贸易站订单获取效率+5%",
           "synergy": null,
           "skillIcon": "bskill_tra_flow_gs",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.t.flow_gold"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -18569,13 +18715,13 @@
             "factions": []
           },
           "skillIcon": "bskill_tra_flow_durin",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.durin",
             "cc.t.flow_gold"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -18627,12 +18773,12 @@
           "description": "进驻贸易站时，订单上限+3，且每有一个泡影国狩猎小队干员进驻贸易站，订单获取效率+20%",
           "synergy": null,
           "skillIcon": "bskill_tra_orchd2",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.mh2"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -18772,12 +18918,12 @@
             "factions": []
           },
           "skillIcon": "bskill_tra_lemuen1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.angel"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -18961,12 +19107,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_ussg",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.ussg"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -19034,12 +19180,12 @@
           "description": "进驻会客室时，线索搜集速度提升10%，与其他萨米干员进驻会客室一起工作时，线索搜集速度额外提升5%，自身心情每小时消耗+0.5",
           "synergy": null,
           "skillIcon": "bskill_meet_spd&sami",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.sm"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -19093,13 +19239,13 @@
           "description": "进驻制造站时，宿舍内每有1名干员则感知信息+1，同时每1点感知信息转化为1点思维链环",
           "synergy": null,
           "skillIcon": "bskill_man_spd_bd_n1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 4,
           "termReferences": [
             "cc.bd_a1",
             "cc.bd_A"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 4
         },
         {
           "slot": 2,
@@ -19116,16 +19262,16 @@
           "description": "进驻制造站时，每2点思维链环+1%生产力",
           "synergy": null,
           "skillIcon": "bskill_man_spd_bd1",
+          "termReferences": [
+            "cc.bd_A"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_A"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -19142,16 +19288,16 @@
           "description": "进驻制造站时，每1点思维链环+1%生产力",
           "synergy": null,
           "skillIcon": "bskill_man_spd_bd2",
+          "termReferences": [
+            "cc.bd_A"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_A"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -19240,13 +19386,13 @@
             "factions": []
           },
           "skillIcon": "bskill_ctrl_cost_expand",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.c.room2",
             "cc.c.sui2_1"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -19837,12 +19983,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_psk",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.psk"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -19970,12 +20116,12 @@
             ]
           },
           "skillIcon": "bskill_power_rec_rhine",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.rh"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -20027,12 +20173,12 @@
           "description": "进驻贸易站时，订单获取效率+10%，固定获取可露希尔特别订单（不视作违约订单）",
           "synergy": null,
           "skillIcon": "bskill_tra_closure",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tra.closure"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -20083,12 +20229,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_t_limit&spd3",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.karlan"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -20683,12 +20829,12 @@
           "description": "进驻控制中枢时，控制中枢内所有干员的心情每小时恢复+0.05；当自身心情处于12以下时，人间烟火+15",
           "synergy": null,
           "skillIcon": "bskill_ctrl_cost_bd1",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_b1"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -20705,12 +20851,12 @@
           "description": "进驻控制中枢时，自身心情每小时消耗+0.5；当自身心情大于12时，感知信息+10",
           "synergy": null,
           "skillIcon": "bskill_ctrl_cost_bd2",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_a1"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -20790,16 +20936,16 @@
           "description": "进驻制造站时，每1点魔物料理+1%生产力",
           "synergy": null,
           "skillIcon": "bskill_man_spd_bd_dungeon",
+          "termReferences": [
+            "cc.bd_dungeon"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_dungeon"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -21185,6 +21331,9 @@
             ]
           },
           "skillIcon": "bskill_train_siracusa",
+          "termReferences": [
+            "cc.g.siracusa"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "PIONEER",
@@ -21196,10 +21345,7 @@
             "SUPPORT",
             "SPECIAL"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.g.siracusa"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -21231,13 +21377,13 @@
           "description": "进驻贸易站时，宿舍内每有1名干员则感知信息+1，同时每1点感知信息转化为1点无声共鸣",
           "synergy": null,
           "skillIcon": "bskill_tra_bd_n1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_a1",
             "cc.bd_B"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -21254,12 +21400,12 @@
           "description": "进驻贸易站时，每4点无声共鸣+1%订单效率",
           "synergy": null,
           "skillIcon": "bskill_tra_spd_bd1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_B"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -21276,12 +21422,12 @@
           "description": "进驻贸易站时，每2点无声共鸣+1%订单效率",
           "synergy": null,
           "skillIcon": "bskill_tra_spd_bd2",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_B"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -21548,12 +21694,12 @@
           "description": "进驻贸易站时，订单获取效率+25%，基建内（不包含副手及活动室）每有一间进驻精英干员的设施，订单获取效率额外+2%（最多10间）",
           "synergy": null,
           "skillIcon": "bskill_ord_spd&tag1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.elite"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -21639,6 +21785,79 @@
       ],
       "isAlter": false
     },
+    "莫菲丝": {
+      "name": "莫菲丝",
+      "appellation": "Morpheus",
+      "rarity": 6,
+      "profession": "术师",
+      "pinyin": "mofeisi",
+      "pinyinInitial": "mfs",
+      "sourceId": "char_4152_morphs",
+      "nationId": "victoria",
+      "groupId": null,
+      "teamId": null,
+      "skills": [
+        {
+          "slot": 1,
+          "buffId": "trade_ord_spd&limit&bd[001]",
+          "buffName": "去吧！卡尔顿",
+          "room": "贸易站",
+          "roomCode": "TRADING",
+          "phase": "初始",
+          "level": 1,
+          "unlockDesc": "初始",
+          "efficiency": 20,
+          "buffColor": "#0075a9",
+          "textColor": "#ffffff",
+          "description": "进驻贸易站时，订单获取效率+20%",
+          "synergy": null,
+          "skillIcon": "bskill_tra_spd1",
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0,
+          "termReferences": []
+        },
+        {
+          "slot": 1,
+          "buffId": "trade_ord_spd&limit&bd[002]",
+          "buffName": "去吧！卡尔顿们",
+          "room": "贸易站",
+          "roomCode": "TRADING",
+          "phase": "精英2",
+          "level": 1,
+          "unlockDesc": "精英2",
+          "efficiency": 25,
+          "buffColor": "#0075a9",
+          "textColor": "#ffffff",
+          "description": "进驻贸易站时，订单获取效率+25%，同时每有1层梦境，则订单获取效率额外+3%",
+          "synergy": {
+            "operators": [
+              "爱丽丝"
+            ],
+            "factions": [],
+            "resources": [
+              {
+                "name": "梦境",
+                "providers": [
+                  "爱丽丝"
+                ],
+                "beneficiaries": [
+                  "莫菲丝"
+                ]
+              }
+            ]
+          },
+          "skillIcon": "bskill_tra_spd&limit_dream",
+          "termReferences": [
+            "cc.bd_a1_a2"
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
+        }
+      ],
+      "isAlter": false
+    },
     "灵知": {
       "name": "灵知",
       "appellation": "Gnosis",
@@ -21685,12 +21904,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_karlan",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.karlan"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -21726,12 +21945,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_t_limit&spd",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.karlan"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -21877,16 +22096,16 @@
           "description": "进驻制造站时，当前制造站内每个莱茵科技类技能为自身+5的仓库上限容量",
           "synergy": null,
           "skillIcon": "bskill_man_limit1",
+          "termReferences": [
+            "cc.sk.manu2"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.sk.manu2"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -22027,12 +22246,12 @@
           "description": "进驻控制中枢时，所有宿舍内精英干员的心情每小时恢复+0.1（同种效果取最高）",
           "synergy": null,
           "skillIcon": "bskill_ctrl_d_r_tag",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.elite"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -22372,12 +22591,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_clear_sui",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.sui"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -22394,13 +22613,13 @@
           "description": "进驻控制中枢时，当自身心情大于12时，人间烟火+15；当自身心情处于12以下时，感知信息+10",
           "synergy": null,
           "skillIcon": "bskill_ctrl_cost_bd1&bd2",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_b1",
             "cc.bd_a1"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -22536,14 +22755,14 @@
             ]
           },
           "skillIcon": "bskill_man_gold&rhine",
+          "termReferences": [
+            "cc.g.rh"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD"
           ],
-          "targetGroupSortId": 1,
-          "termReferences": [
-            "cc.g.rh"
-          ]
+          "targetGroupSortId": 1
         }
       ],
       "isAlter": false
@@ -22575,12 +22794,12 @@
           "description": "进驻宿舍时，该宿舍内每有1名干员，无声共鸣+1",
           "synergy": null,
           "skillIcon": "bskill_dorm_bdnum",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_B"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -22597,12 +22816,12 @@
           "description": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.2，每有5点无声共鸣，该宿舍内所有干员的心情每小时恢复额外+0.01（同种效果取最高）",
           "synergy": null,
           "skillIcon": "bskill_dorm_rec_allbd",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_B"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -22813,12 +23032,12 @@
           "description": "进驻控制中枢时，自身心情每小时消耗+0.5，木天蓼+8",
           "synergy": null,
           "skillIcon": "bskill_ctrl_cost_felyne",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_felyne"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -22846,12 +23065,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_token_p_spd2",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.mh"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -23192,12 +23411,12 @@
           "description": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.55（同种效果取最高），如果目标是拉特兰干员，则恢复效果额外+0.45",
           "synergy": null,
           "skillIcon": "bskill_dorm_single_laterano",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.laterano"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -23214,12 +23433,12 @@
           "description": "进驻贸易站时，同个贸易站中每有1名拉特兰干员，当前贸易站订单获取效率+15%",
           "synergy": null,
           "skillIcon": "bskill_tra_laterano1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.laterano"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -23266,12 +23485,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_cost_aegir",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.abyssal"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -23303,14 +23522,14 @@
             ]
           },
           "skillIcon": "bskill_ctrl_aegir",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.abyssal",
             "cc.c.abyssal2_1",
             "cc.c.abyssal2_3"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -23342,14 +23561,14 @@
             ]
           },
           "skillIcon": "bskill_ctrl_aegir2",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.abyssal",
             "cc.c.abyssal2_2",
             "cc.c.abyssal2_3"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -23381,16 +23600,16 @@
           "description": "进驻制造站时，当前制造站内每个标准化类技能为自身+5%的生产力",
           "synergy": null,
           "skillIcon": "bskill_man_skill_spd",
+          "termReferences": [
+            "cc.sk.manu1"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.sk.manu1"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -23690,16 +23909,16 @@
             ]
           },
           "skillIcon": "bskill_man_p3r",
+          "termReferences": [
+            "cc.tag.sees"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.tag.sees"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -23731,16 +23950,16 @@
           "description": "进驻制造站时，当前制造站内每个莱茵科技类技能为自身+5%的生产力",
           "synergy": null,
           "skillIcon": "bskill_man_skill_spd2",
+          "termReferences": [
+            "cc.sk.manu2"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.sk.manu2"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -23809,6 +24028,9 @@
             ]
           },
           "skillIcon": "bskill_train_defense",
+          "termReferences": [
+            "cc.g.Defence"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "PIONEER",
@@ -23820,10 +24042,7 @@
             "SUPPORT",
             "SPECIAL"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.g.Defence"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -23875,13 +24094,13 @@
           "description": "进驻控制中枢时，若外势大于等于实地，所有贸易站订单效率+7%；若实地大于外势，所有制造站生产力+2%（同种效果取最高）",
           "synergy": null,
           "skillIcon": "bskill_ctrl_tra&prod",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_wang_1",
             "cc.bd_wang_2"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -24627,12 +24846,12 @@
           "description": "进驻人力办公室时，人脉资源的联络速度+30%，基建内（不包含副手及活动室）每有一间进驻精英干员的设施，联络速度额外+4%（最多5间）",
           "synergy": null,
           "skillIcon": "bskill_hire_kalts2",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.elite"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -24878,16 +25097,16 @@
           "description": "进驻制造站时，每3点人间烟火+1%生产力",
           "synergy": null,
           "skillIcon": "bskill_man_spd_bd7",
+          "termReferences": [
+            "cc.bd_b1"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_GOLD",
             "F_EXP",
             "F_DIAMOND"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_b1"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -25275,12 +25494,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_bd_spd",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.bs"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -25481,12 +25700,12 @@
             ]
           },
           "skillIcon": "bskill_dorm_sui",
-          "buffCategory": "RECOVERY",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.sui"
-          ]
+          ],
+          "buffCategory": "RECOVERY",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -25503,6 +25722,9 @@
           "description": "进驻训练室协助位时，心情每小时消耗+1，每1点人间烟火+1%专精技能训练速度",
           "synergy": null,
           "skillIcon": "bskill_train_bd",
+          "termReferences": [
+            "cc.bd_b1"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "PIONEER",
@@ -25514,10 +25736,7 @@
             "SUPPORT",
             "SPECIAL"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.bd_b1"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -25639,12 +25858,12 @@
             ]
           },
           "skillIcon": "bskill_token_prod_spd3_lungmenguard",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.lgd"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -25796,13 +26015,13 @@
             ]
           },
           "skillIcon": "bskill_ctrl_cost_bd3",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.sui",
             "cc.bd_b1"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -25819,14 +26038,14 @@
           "description": "进驻控制中枢时，其他设施内处于工作状态的干员心情每小时恢复+0.05；同时每有20点人间烟火，则额外+0.05，（与控制中枢加成有特殊比较规则）",
           "synergy": null,
           "skillIcon": "bskill_ctrl_cost_bd4",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.c.room2",
             "cc.bd_b1",
             "cc.c.sui2_1"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -26127,12 +26346,12 @@
           "description": "进驻控制中枢时，所有生产贵金属类配方的制造站生产力+0.5%，每有20点热情值，所有生产贵金属类配方的制造站生产力+0.5%",
           "synergy": null,
           "skillIcon": "bskill_ctrl_p_oblvns",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_mujica"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 1,
@@ -26149,12 +26368,12 @@
           "description": "进驻控制中枢时，所有生产贵金属类配方的制造站生产力+1%，每有20点热情值，所有生产贵金属类配方的制造站生产力+1%",
           "synergy": null,
           "skillIcon": "bskill_ctrl_p_oblvns",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_mujica"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -26211,12 +26430,12 @@
             "factions": []
           },
           "skillIcon": "bskill_tra_par&per1",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.c.room3"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 1,
@@ -26238,12 +26457,12 @@
             "factions": []
           },
           "skillIcon": "bskill_tra_par&per2",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.c.room3"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -26313,6 +26532,9 @@
             ]
           },
           "skillIcon": "bskill_train_abyssal",
+          "termReferences": [
+            "cc.g.abyssal"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "PIONEER",
@@ -26324,10 +26546,7 @@
             "SUPPORT",
             "SPECIAL"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.g.abyssal"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -26379,12 +26598,12 @@
           "description": "进驻贸易站时，固定获取特别独占订单（不视作违约订单），且该类订单不受任何订单获取效率的影响",
           "synergy": null,
           "skillIcon": "bskill_tra_pepe",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tra.pepe"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -26454,14 +26673,14 @@
             ]
           },
           "skillIcon": "bskill_formula_spd_headb2",
+          "termReferences": [
+            "cc.g.ussg"
+          ],
           "buffCategory": "OUTPUT",
           "targets": [
             "F_EXP"
           ],
-          "targetGroupSortId": 2,
-          "termReferences": [
-            "cc.g.ussg"
-          ]
+          "targetGroupSortId": 2
         },
         {
           "slot": 2,
@@ -26494,12 +26713,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_c_ussg",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.ussg"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -26546,12 +26765,12 @@
             ]
           },
           "skillIcon": "bskill_ctrl_lungmen",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.lgd"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         },
         {
           "slot": 2,
@@ -26962,12 +27181,12 @@
           "description": "进驻控制中枢时，每个进驻在制造站的骑士干员生产力+7%",
           "synergy": null,
           "skillIcon": "bskill_ctrl_fraction_knight",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.tag.knight"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false
@@ -27034,12 +27253,12 @@
             ]
           },
           "skillIcon": "trade_ord_spd&par2",
-          "buffCategory": "OUTPUT",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.g.glasgow"
-          ]
+          ],
+          "buffCategory": "OUTPUT",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -27091,12 +27310,12 @@
           "description": "进驻会客室时，线索搜集速度提升20%，同时每10点人间烟火额外提升1%",
           "synergy": null,
           "skillIcon": "bskill_meet_bd_to_spd",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.bd_b1"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -27254,14 +27473,14 @@
           "description": "进驻训练室协助位时，每完整协助完成1次专精训练，累计一定武道。武道达到上限时，下一次开始协助近卫干员训练专精技能至1级将立即完成，并消耗已有武道",
           "synergy": null,
           "skillIcon": "bskill_train_accmu_guard1",
+          "termReferences": [
+            "cc.t.accmuguard1"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "WARRIOR"
           ],
-          "targetGroupSortId": 2,
-          "termReferences": [
-            "cc.t.accmuguard1"
-          ]
+          "targetGroupSortId": 2
         }
       ],
       "isAlter": false
@@ -27350,6 +27569,9 @@
           "description": "进驻训练室协助位时，基建内（不包含副手及活动室使用者）每名骑士干员为当前干员的专精技能训练速度+5%（最多生效5名）",
           "synergy": null,
           "skillIcon": "bskill_train_knight_bd1",
+          "termReferences": [
+            "cc.tag.knight"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "PIONEER",
@@ -27361,10 +27583,7 @@
             "SUPPORT",
             "SPECIAL"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.tag.knight"
-          ]
+          "targetGroupSortId": 0
         },
         {
           "slot": 1,
@@ -27381,6 +27600,9 @@
           "description": "进驻训练室协助位时，基建内（不包含副手及活动室使用者）每名骑士干员为当前干员的专精技能训练速度+5%（最多生效8名）",
           "synergy": null,
           "skillIcon": "bskill_train_knight_bd2",
+          "termReferences": [
+            "cc.tag.knight"
+          ],
           "buffCategory": "FUNCTION",
           "targets": [
             "PIONEER",
@@ -27392,10 +27614,7 @@
             "SUPPORT",
             "SPECIAL"
           ],
-          "targetGroupSortId": 0,
-          "termReferences": [
-            "cc.tag.knight"
-          ]
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": true
@@ -27664,14 +27883,14 @@
           "description": "进驻控制中枢时，部分设施内处于工作状态的干员心情每小时恢复+0.1；同时控制中枢内部分技能可以为其他设施内处于工作状态的干员额外提供心情恢复",
           "synergy": null,
           "skillIcon": "bskill_ctrl_lonely",
-          "buffCategory": "FUNCTION",
-          "targets": [],
-          "targetGroupSortId": 0,
           "termReferences": [
             "cc.c.room1",
             "cc.c.skill",
             "cc.c.room2"
-          ]
+          ],
+          "buffCategory": "FUNCTION",
+          "targets": [],
+          "targetGroupSortId": 0
         }
       ],
       "isAlter": false

@@ -1,34 +1,34 @@
 {
   "manifest": {
-    "generatedAt": "2026-11-05T05:26:29.219473+00:00",
-    "sourceVersion": "Stream://torappu-data/v079/rel79.0\nChange:127206 on 2026/10/28\nVersionControl:79.0.0",
-    "sourceCommit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
-    "operatorCount": 438,
-    "buffDefinitionCount": 778,
-    "skillStageCount": 944,
-    "highestSkillCount": 770,
-    "buildingSha256": "8092fc04f331b579cea088b6d8d21cc3c9af5e73823c971ba815fc5df48a99c7",
-    "charactersSha256": "6a61f54802ee194dbb21968976eb99e2a4050e38928bd24bd2b770479076cea1",
+    "generatedAt": "2026-12-05T18:39:38.637Z",
+    "sourceVersion": "Stream://torappu-data/v080/rel80.0\nChange:129750 on 2026/11/27\nVersionControl:80.0.0",
+    "sourceCommit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
+    "operatorCount": 441,
+    "buffDefinitionCount": 785,
+    "skillStageCount": 951,
+    "highestSkillCount": 774,
+    "buildingSha256": "1dec5fdf023274c5a80f9c4ddacb1af755b1f3f1bda564d784d736ecbdd3ab2b",
+    "charactersSha256": "2da6efabc403692b2d1275071323b5e3c96173a24df42de6ff3da38a36f099af",
     "sources": {
       "building_data.json": {
-        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/building_data.json",
-        "sha256": "8092fc04f331b579cea088b6d8d21cc3c9af5e73823c971ba815fc5df48a99c7"
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/building_data.json",
+        "sha256": "1dec5fdf023274c5a80f9c4ddacb1af755b1f3f1bda564d784d736ecbdd3ab2b"
       },
       "character_table.json": {
-        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/character_table.json",
-        "sha256": "6a61f54802ee194dbb21968976eb99e2a4050e38928bd24bd2b770479076cea1"
-      },
-      "data_version.txt": {
-        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/data_version.txt",
-        "sha256": "15c3f0a4ebb9ca1bad93bff853f74939c4ca5ad8c766c740b5070bf32bb59df6"
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/character_table.json",
+        "sha256": "2da6efabc403692b2d1275071323b5e3c96173a24df42de6ff3da38a36f099af"
       },
       "gamedata_const.json": {
-        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/gamedata_const.json",
-        "sha256": "6d0cddc5153b4b43c9cddd829b3c075da109f246b0229398a97bcca03db08109"
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/gamedata_const.json",
+        "sha256": "5d949a4fc9bafe845482ec3a4009fd5df0b745470bcb3f8d24132827ee17bc0f"
       },
       "item_table.json": {
-        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/63c7cec73c3858d0ae913f85cc89af3cef4d744f/zh_CN/gamedata/excel/item_table.json",
-        "sha256": "5fc6024508da7c5a5743af5cce69da25c42324aa468458533214d041b3a26ce8"
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/item_table.json",
+        "sha256": "0aa8028f281af93674e2dbe5bf47ed7ede74d92ed5fd3e7c92e6f9b343bc1707"
+      },
+      "data_version.txt": {
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/a4a8be6de10f69f96490c0d3e7282759b8b0941c/zh_CN/gamedata/excel/data_version.txt",
+        "sha256": "53ea696de42ae76f161d4575016d047d491bbc4637e90a8c4b8627e57962cf1b"
       }
     },
     "sourceManifest": "gamedata-source-manifest.json",
@@ -100,7 +100,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_009_12fce"
       }
     },
@@ -166,7 +166,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_225_haak"
       }
     },
@@ -255,7 +255,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4178_alanna"
       }
     },
@@ -325,7 +325,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_446_aroma"
       }
     },
@@ -389,7 +389,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_002_amiya"
       }
     },
@@ -453,7 +453,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4132_ascln"
       }
     },
@@ -519,7 +519,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_277_sqrrel"
       }
     },
@@ -583,7 +583,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4218_aigis"
       }
     },
@@ -650,7 +650,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4043_erato"
       }
     },
@@ -723,7 +723,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4123_ela"
       }
     },
@@ -799,7 +799,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4009_irene"
       }
     },
@@ -868,7 +868,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_127_estell"
       }
     },
@@ -934,7 +934,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_180_amgoat"
       }
     },
@@ -998,7 +998,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_338_iris"
       }
     },
@@ -1062,7 +1062,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_302_glaze"
       }
     },
@@ -1130,7 +1130,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_211_adnach"
       }
     },
@@ -1193,7 +1193,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_291_aglina"
       }
     },
@@ -1258,7 +1258,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_212_ansel"
       }
     },
@@ -1321,7 +1321,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_218_cuttle"
       }
     },
@@ -1385,7 +1385,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_236_rope"
       }
     },
@@ -1468,7 +1468,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4131_odda"
       }
     },
@@ -1531,7 +1531,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4245_alga"
       }
     },
@@ -1599,7 +1599,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_346_aosta"
       }
     },
@@ -1663,7 +1663,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4186_tmoris"
       }
     },
@@ -1730,7 +1730,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_204_platnm"
       }
     },
@@ -1801,7 +1801,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_128_plosis"
       }
     },
@@ -1869,7 +1869,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4072_ironmn"
       }
     },
@@ -1935,7 +1935,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_118_yuki"
       }
     },
@@ -2024,7 +2024,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1026_gvial2"
       }
     },
@@ -2087,7 +2087,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_252_bibeak"
       }
     },
@@ -2150,7 +2150,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4166_varkis"
       }
     },
@@ -2213,7 +2213,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_325_bison"
       }
     },
@@ -2283,7 +2283,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_284_spot"
       }
     },
@@ -2372,7 +2372,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_388_mint"
       }
     },
@@ -2438,7 +2438,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_230_savage"
       }
     },
@@ -2525,7 +2525,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_304_zebra"
       }
     },
@@ -2608,7 +2608,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4037_demetr"
       }
     },
@@ -2676,7 +2676,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_369_bena"
       }
     },
@@ -2751,7 +2751,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_265_sophia"
       }
     },
@@ -2815,7 +2815,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4104_coldst"
       }
     },
@@ -2879,7 +2879,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_487_bobb"
       }
     },
@@ -2962,7 +2962,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_258_podego"
       }
     },
@@ -3030,7 +3030,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4223_botany"
       }
     },
@@ -3094,7 +3094,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4004_pudd"
       }
     },
@@ -3161,7 +3161,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_356_broca"
       }
     },
@@ -3232,7 +3232,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4155_talr"
       }
     },
@@ -3302,7 +3302,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4106_bryota"
       }
     },
@@ -3368,7 +3368,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_289_gyuki"
       }
     },
@@ -3432,7 +3432,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4047_pianst"
       }
     },
@@ -3496,7 +3496,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_010_chen"
       }
     },
@@ -3560,7 +3560,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1027_greyy2"
       }
     },
@@ -3623,7 +3623,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_377_gdglow"
       }
     },
@@ -3687,7 +3687,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_445_wscoot"
       }
     },
@@ -3751,7 +3751,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4065_judge"
       }
     },
@@ -3818,7 +3818,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_475_akafyu"
       }
     },
@@ -3882,7 +3882,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1050_chen3"
       }
     },
@@ -3949,7 +3949,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4082_qiubai"
       }
     },
@@ -4015,8 +4015,71 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_174_slbell"
+      }
+    },
+    {
+      "name": "初旬",
+      "sourceId": "char_4241_renatu",
+      "rarity": "TIER_5",
+      "levelCaps": [
+        50,
+        70,
+        80
+      ],
+      "nationId": "victoria",
+      "groupId": null,
+      "teamId": null,
+      "maxManpower": 8640000,
+      "isAlter": false,
+      "slots": [
+        [
+          {
+            "buffId": "hire_spd_cost[240]",
+            "buffName": "社会化训练·α",
+            "buffIcon": "hire",
+            "skillIcon": "bskill_hire_skgoat3",
+            "sortId": 8804,
+            "buffColor": "#565656",
+            "textColor": "#ffffff",
+            "buffCategory": "FUNCTION",
+            "roomType": "HIRE",
+            "description": "进驻人力办公室时，人脉资源的联络速度<@cc.vup>+30%</>，心情每小时消耗<@cc.vdown>+1</>",
+            "efficiency": 30,
+            "targetGroupSortId": 0,
+            "targets": [],
+            "unlock": {
+              "phase": "PHASE_0",
+              "level": 1
+            }
+          },
+          {
+            "buffId": "hire_spd_cost[250]",
+            "buffName": "社会化训练·β",
+            "buffIcon": "hire",
+            "skillIcon": "bskill_hire_skgoat4",
+            "sortId": 8805,
+            "buffColor": "#565656",
+            "textColor": "#ffffff",
+            "buffCategory": "FUNCTION",
+            "roomType": "HIRE",
+            "description": "进驻人力办公室时，人脉资源的联络速度<@cc.vup>+45%</>，心情每小时消耗<@cc.vdown>+1</>",
+            "efficiency": 45,
+            "targetGroupSortId": 0,
+            "targets": [],
+            "unlock": {
+              "phase": "PHASE_2",
+              "level": 1
+            }
+          }
+        ],
+        []
+      ],
+      "source": {
+        "kind": "gamedata",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
+        "characterId": "char_4241_renatu"
       }
     },
     {
@@ -4102,7 +4165,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1016_agoat2"
       }
     },
@@ -4166,7 +4229,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_427_vigil"
       }
     },
@@ -4229,7 +4292,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_494_vendla"
       }
     },
@@ -4297,7 +4360,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1031_slent2"
       }
     },
@@ -4364,7 +4427,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_362_saga"
       }
     },
@@ -4431,7 +4494,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_157_dagda"
       }
     },
@@ -4495,7 +4558,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4110_delphn"
       }
     },
@@ -4578,7 +4641,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4032_provs"
       }
     },
@@ -4655,7 +4718,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4126_fuze"
       }
     },
@@ -4738,7 +4801,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_393_toledo"
       }
     },
@@ -4802,7 +4865,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_102_texas"
       }
     },
@@ -4887,7 +4950,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_183_skgoat"
       }
     },
@@ -4951,7 +5014,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1034_jesca2"
       }
     },
@@ -5025,7 +5088,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4191_tippi"
       }
     },
@@ -5089,7 +5152,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4195_radian"
       }
     },
@@ -5159,7 +5222,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_181_flower"
       }
     },
@@ -5230,7 +5293,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4208_wintim"
       }
     },
@@ -5313,7 +5376,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4244_tocka"
       }
     },
@@ -5381,7 +5444,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_452_bstalk"
       }
     },
@@ -5454,7 +5517,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_130_doberm"
       }
     },
@@ -5515,7 +5578,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_501_durin"
       }
     },
@@ -5579,7 +5642,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4147_mitm"
       }
     },
@@ -5642,7 +5705,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_294_ayer"
       }
     },
@@ -5708,7 +5771,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_159_peacok"
       }
     },
@@ -5780,7 +5843,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4048_doroth"
       }
     },
@@ -5843,7 +5906,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4083_chimes"
       }
     },
@@ -5930,7 +5993,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_271_spikes"
       }
     },
@@ -5994,7 +6057,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4148_philae"
       }
     },
@@ -6058,7 +6121,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_300_phenxi"
       }
     },
@@ -6125,7 +6188,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_123_fang"
       }
     },
@@ -6208,7 +6271,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4182_oblvns"
       }
     },
@@ -6274,7 +6337,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_222_bpipe"
       }
     },
@@ -6338,7 +6401,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4016_kazema"
       }
     },
@@ -6402,7 +6465,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4222_taraxa"
       }
     },
@@ -6508,7 +6571,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_106_franka"
       }
     },
@@ -6573,7 +6636,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_120_hibisc"
       }
     },
@@ -6636,7 +6699,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4031_liesel"
       }
     },
@@ -6719,7 +6782,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_474_glady"
       }
     },
@@ -6786,7 +6849,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_220_grani"
       }
     },
@@ -6849,7 +6912,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_326_glacus"
       }
     },
@@ -6918,7 +6981,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_253_greyy"
       }
     },
@@ -6982,7 +7045,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_196_sunbr"
       }
     },
@@ -7071,7 +7134,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1023_ghost2"
       }
     },
@@ -7135,7 +7198,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4163_rosesa"
       }
     },
@@ -7218,7 +7281,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4246_dminon"
       }
     },
@@ -7285,7 +7348,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_394_hadiya"
       }
     },
@@ -7349,7 +7412,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4114_harold"
       }
     },
@@ -7432,7 +7495,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4045_heidi"
       }
     },
@@ -7500,7 +7563,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4066_highmo"
       }
     },
@@ -7563,7 +7626,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4079_haini"
       }
     },
@@ -7629,7 +7692,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1021_kroos2"
       }
     },
@@ -7702,7 +7765,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_341_sntlla"
       }
     },
@@ -7770,7 +7833,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4039_horn"
       }
     },
@@ -7834,7 +7897,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_297_hamoni"
       }
     },
@@ -7904,7 +7967,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4041_chnut"
       }
     },
@@ -7967,7 +8030,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4088_hodrer"
       }
     },
@@ -8071,7 +8134,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_188_helage"
       }
     },
@@ -8142,7 +8205,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_108_silent"
       }
     },
@@ -8208,7 +8271,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_340_shwaz"
       }
     },
@@ -8291,7 +8354,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4046_ebnhlz"
       }
     },
@@ -8357,7 +8420,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_500_noirc"
       }
     },
@@ -8420,7 +8483,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4140_lasher"
       }
     },
@@ -8489,7 +8552,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_226_hmau"
       }
     },
@@ -8553,7 +8616,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_144_red"
       }
     },
@@ -8621,7 +8684,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_290_vigna"
       }
     },
@@ -8685,7 +8748,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4023_rfalcn"
       }
     },
@@ -8753,7 +8816,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_190_clour"
       }
     },
@@ -8817,7 +8880,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4055_bgsnow"
       }
     },
@@ -8879,7 +8942,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4220_kormr"
       }
     },
@@ -8946,7 +9009,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_171_bldsk"
       }
     },
@@ -9014,7 +9077,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_243_waaifu"
       }
     },
@@ -9090,7 +9153,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1038_whitw2"
       }
     },
@@ -9156,7 +9219,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_017_huang"
       }
     },
@@ -9227,7 +9290,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_431_ashlok"
       }
     },
@@ -9291,7 +9354,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_367_swllow"
       }
     },
@@ -9355,7 +9418,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_456_ash"
       }
     },
@@ -9419,7 +9482,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1030_noirc2"
       }
     },
@@ -9483,7 +9546,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_493_firwhl"
       }
     },
@@ -9554,7 +9617,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_163_hpsts"
       }
     },
@@ -9637,7 +9700,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4027_heyak"
       }
     },
@@ -9707,7 +9770,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4230_mcnist"
       }
     },
@@ -9770,7 +9833,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4203_kichi"
       }
     },
@@ -9837,7 +9900,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_422_aurora"
       }
     },
@@ -9901,7 +9964,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_401_elysm"
       }
     },
@@ -9975,7 +10038,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_293_thorns"
       }
     },
@@ -10043,7 +10106,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_187_ccheal"
       }
     },
@@ -10107,7 +10170,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4237_jcinta"
       }
     },
@@ -10175,7 +10238,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_349_chiave"
       }
     },
@@ -10264,7 +10327,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1013_chen2"
       }
     },
@@ -10330,7 +10393,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_260_durnar"
       }
     },
@@ -10399,7 +10462,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1028_texas2"
       }
     },
@@ -10482,7 +10545,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4116_blkkgt"
       }
     },
@@ -10545,7 +10608,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4036_forcer"
       }
     },
@@ -10611,7 +10674,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_199_yak"
       }
     },
@@ -10675,7 +10738,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_272_strong"
       }
     },
@@ -10739,7 +10802,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_347_jaksel"
       }
     },
@@ -10807,7 +10870,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_235_jesica"
       }
     },
@@ -10875,7 +10938,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4217_makoto"
       }
     },
@@ -10966,7 +11029,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4078_bdhkgt"
       }
     },
@@ -11029,7 +11092,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_306_leizi"
       }
     },
@@ -11118,7 +11181,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4169_caledo"
       }
     },
@@ -11192,7 +11255,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4019_ncdeer"
       }
     },
@@ -11259,7 +11322,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1042_phatm2"
       }
     },
@@ -11326,7 +11389,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4221_ju"
       }
     },
@@ -11394,7 +11457,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_328_cammou"
       }
     },
@@ -11457,7 +11520,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_214_kafka"
       }
     },
@@ -11524,7 +11587,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_426_billro"
       }
     },
@@ -11591,7 +11654,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_209_ardign"
       }
     },
@@ -11660,7 +11723,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_003_kalts"
       }
     },
@@ -11753,7 +11816,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1052_kalts2"
       }
     },
@@ -11851,7 +11914,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4162_cathy"
       }
     },
@@ -11915,7 +11978,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4228_closur"
       }
     },
@@ -11978,7 +12041,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_201_moeshd"
       }
     },
@@ -12042,7 +12105,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4231_clemnt"
       }
     },
@@ -12109,7 +12172,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_124_kroos"
       }
     },
@@ -12177,7 +12240,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_301_cutter"
       }
     },
@@ -12245,7 +12308,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_2013_cerber"
       }
     },
@@ -12309,7 +12372,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_101_sora"
       }
     },
@@ -12374,7 +12437,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_282_catap"
       }
     },
@@ -12457,7 +12520,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4015_spuria"
       }
     },
@@ -12520,7 +12583,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_332_archet"
       }
     },
@@ -12584,7 +12647,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_405_absin"
       }
     },
@@ -12651,7 +12714,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_250_phatom"
       }
     },
@@ -12714,7 +12777,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_140_whitew"
       }
     },
@@ -12782,7 +12845,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_373_lionhd"
       }
     },
@@ -12846,7 +12909,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4142_laios"
       }
     },
@@ -12935,7 +12998,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4117_ray"
       }
     },
@@ -13002,7 +13065,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_129_bluep"
       }
     },
@@ -13066,7 +13129,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_322_lmlee"
       }
     },
@@ -13155,7 +13218,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1049_catap2"
       }
     },
@@ -13218,7 +13281,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_107_liskam"
       }
     },
@@ -13281,7 +13344,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4193_lemuen"
       }
     },
@@ -13353,7 +13416,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1036_fang2"
       }
     },
@@ -13424,7 +13487,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_237_gravel"
       }
     },
@@ -13492,7 +13555,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_194_leto"
       }
     },
@@ -13560,7 +13623,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_137_brownb"
       }
     },
@@ -13626,7 +13689,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4225_tanya"
       }
     },
@@ -13690,7 +13753,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4080_lin"
       }
     },
@@ -13754,7 +13817,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_148_nearl"
       }
     },
@@ -13818,7 +13881,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1033_swire2"
       }
     },
@@ -13881,7 +13944,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_115_headbr"
       }
     },
@@ -13944,7 +14007,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4102_threye"
       }
     },
@@ -14031,7 +14094,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1045_svash2"
       }
     },
@@ -14095,7 +14158,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_206_gnosis"
       }
     },
@@ -14162,7 +14225,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_358_lisa"
       }
     },
@@ -14227,7 +14290,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_192_falco"
       }
     },
@@ -14293,7 +14356,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4187_graceb"
       }
     },
@@ -14357,7 +14420,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_2023_ling"
       }
     },
@@ -14420,7 +14483,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4042_lumen"
       }
     },
@@ -14488,7 +14551,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_126_shotst"
       }
     },
@@ -14551,7 +14614,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_486_takila"
       }
     },
@@ -14626,7 +14689,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4196_reckpr"
       }
     },
@@ -14694,7 +14757,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4130_luton"
       }
     },
@@ -14779,7 +14842,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4232_hbound"
       }
     },
@@ -14849,7 +14912,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_433_windft"
       }
     },
@@ -14919,7 +14982,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_484_robrta"
       }
     },
@@ -14986,7 +15049,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_451_robin"
       }
     },
@@ -15048,8 +15111,91 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4215_buddy"
+      }
+    },
+    {
+      "name": "罗兰",
+      "sourceId": "char_4240_roland",
+      "rarity": "TIER_5",
+      "levelCaps": [
+        50,
+        70,
+        80
+      ],
+      "nationId": "victoria",
+      "groupId": null,
+      "teamId": null,
+      "maxManpower": 8640000,
+      "isAlter": false,
+      "slots": [
+        [
+          {
+            "buffId": "dorm_rec_all[015]",
+            "buffName": "面面俱到",
+            "buffIcon": "dormitory",
+            "skillIcon": "bskill_dorm_all2",
+            "sortId": 5406,
+            "buffColor": "#21cdcb",
+            "textColor": "#ffffff",
+            "buffCategory": "RECOVERY",
+            "roomType": "DORMITORY",
+            "description": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复<@cc.vup>+0.15</>（同种效果取最高）",
+            "efficiency": 0,
+            "targetGroupSortId": 0,
+            "targets": [],
+            "unlock": {
+              "phase": "PHASE_0",
+              "level": 1
+            }
+          },
+          {
+            "buffId": "dorm_rec_all[031]",
+            "buffName": "无微不至",
+            "buffIcon": "dormitory",
+            "skillIcon": "bskill_dorm_all3",
+            "sortId": 5429,
+            "buffColor": "#21cdcb",
+            "textColor": "#ffffff",
+            "buffCategory": "RECOVERY",
+            "roomType": "DORMITORY",
+            "description": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复<@cc.vup>+0.2</>（同种效果取最高）",
+            "efficiency": 0,
+            "targetGroupSortId": 0,
+            "targets": [],
+            "unlock": {
+              "phase": "PHASE_2",
+              "level": 1
+            }
+          }
+        ],
+        [
+          {
+            "buffId": "meet_spd_notOwned[005]",
+            "buffName": "茶会邀约",
+            "buffIcon": "meeting",
+            "skillIcon": "bskill_meet_spdNotOwned1",
+            "sortId": 6817,
+            "buffColor": "#dd653f",
+            "textColor": "#ffffff",
+            "buffCategory": "FUNCTION",
+            "roomType": "MEETING",
+            "description": "进驻会客室时，更容易获得线索板上尚未拥有的线索",
+            "efficiency": 0,
+            "targetGroupSortId": 0,
+            "targets": [],
+            "unlock": {
+              "phase": "PHASE_2",
+              "level": 1
+            }
+          }
+        ]
+      ],
+      "source": {
+        "kind": "gamedata",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
+        "characterId": "char_4240_roland"
       }
     },
     {
@@ -15122,7 +15268,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4067_lolxh"
       }
     },
@@ -15198,7 +15344,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4133_logos"
       }
     },
@@ -15269,7 +15415,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4040_rockr"
       }
     },
@@ -15333,7 +15479,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4064_mlynar"
       }
     },
@@ -15428,7 +15574,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4141_marcil"
       }
     },
@@ -15502,7 +15648,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_248_mgllan"
       }
     },
@@ -15569,7 +15715,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4006_melnte"
       }
     },
@@ -15637,7 +15783,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_208_melan"
       }
     },
@@ -15701,7 +15847,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_133_mm"
       }
     },
@@ -15774,7 +15920,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_242_otter"
       }
     },
@@ -15865,7 +16011,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_391_rosmon"
       }
     },
@@ -15929,7 +16075,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4017_puzzle"
       }
     },
@@ -15996,7 +16142,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_122_beagle"
       }
     },
@@ -16063,7 +16209,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_344_beewax"
       }
     },
@@ -16150,7 +16296,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_449_glider"
       }
     },
@@ -16233,7 +16379,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4071_peper"
       }
     },
@@ -16301,7 +16447,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4229_aphris"
       }
     },
@@ -16365,7 +16511,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_154_morgan"
       }
     },
@@ -16448,7 +16594,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4134_cetsyr"
       }
     },
@@ -16514,8 +16660,71 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_117_myrrh"
+      }
+    },
+    {
+      "name": "莫菲丝",
+      "sourceId": "char_4152_morphs",
+      "rarity": "TIER_6",
+      "levelCaps": [
+        50,
+        80,
+        90
+      ],
+      "nationId": "victoria",
+      "groupId": null,
+      "teamId": null,
+      "maxManpower": 8640000,
+      "isAlter": false,
+      "slots": [
+        [
+          {
+            "buffId": "trade_ord_spd&limit&bd[001]",
+            "buffName": "去吧！卡尔顿",
+            "buffIcon": "trading",
+            "skillIcon": "bskill_tra_spd1",
+            "sortId": 4103,
+            "buffColor": "#0075a9",
+            "textColor": "#ffffff",
+            "buffCategory": "OUTPUT",
+            "roomType": "TRADING",
+            "description": "进驻贸易站时，订单获取效率<@cc.vup>+20%</>",
+            "efficiency": 20,
+            "targetGroupSortId": 0,
+            "targets": [],
+            "unlock": {
+              "phase": "PHASE_0",
+              "level": 1
+            }
+          },
+          {
+            "buffId": "trade_ord_spd&limit&bd[002]",
+            "buffName": "去吧！卡尔顿们",
+            "buffIcon": "trading",
+            "skillIcon": "bskill_tra_spd&limit_dream",
+            "sortId": 4104,
+            "buffColor": "#0075a9",
+            "textColor": "#ffffff",
+            "buffCategory": "OUTPUT",
+            "roomType": "TRADING",
+            "description": "进驻贸易站时，订单获取效率<@cc.vup>+25%</>，同时每有1层<$cc.bd_a1_a2><@cc.rem>梦境</></>，则订单获取效率额外<@cc.vup>+3%</>",
+            "efficiency": 25,
+            "targetGroupSortId": 0,
+            "targets": [],
+            "unlock": {
+              "phase": "PHASE_2",
+              "level": 1
+            }
+          }
+        ],
+        []
+      ],
+      "source": {
+        "kind": "gamedata",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
+        "characterId": "char_4152_morphs"
       }
     },
     {
@@ -16577,7 +16786,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_213_mostma"
       }
     },
@@ -16641,7 +16850,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_249_mlyss"
       }
     },
@@ -16709,7 +16918,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4171_wulfen"
       }
     },
@@ -16773,7 +16982,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_185_frncat"
       }
     },
@@ -16840,7 +17049,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4025_aprot2"
       }
     },
@@ -16906,7 +17115,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4138_narant"
       }
     },
@@ -16976,7 +17185,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4212_nasti"
       }
     },
@@ -17039,7 +17248,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_103_angel"
       }
     },
@@ -17122,7 +17331,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4146_nymph"
       }
     },
@@ -17190,7 +17399,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_311_mudrok"
       }
     },
@@ -17258,7 +17467,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_2014_nian"
       }
     },
@@ -17345,7 +17554,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1051_headb2"
       }
     },
@@ -17413,7 +17622,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4173_nowell"
       }
     },
@@ -17479,7 +17688,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_485_pallas"
       }
     },
@@ -17547,7 +17756,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_381_bubble"
       }
     },
@@ -17614,7 +17823,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_281_popka"
       }
     },
@@ -17681,7 +17890,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4234_pedro"
       }
     },
@@ -17745,7 +17954,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4058_pepe"
       }
     },
@@ -17808,7 +18017,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_145_prove"
       }
     },
@@ -17872,7 +18081,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4144_chilc"
       }
     },
@@ -17936,7 +18145,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1029_yato2"
       }
     },
@@ -17999,7 +18208,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_478_kirara"
       }
     },
@@ -18071,7 +18280,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4062_totter"
       }
     },
@@ -18135,7 +18344,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_479_sleach"
       }
     },
@@ -18203,7 +18412,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_488_buildr"
       }
     },
@@ -18267,7 +18476,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_149_scave"
       }
     },
@@ -18333,7 +18542,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_385_finlpp"
       }
     },
@@ -18416,7 +18625,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4026_vulpis"
       }
     },
@@ -18484,7 +18693,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_363_toddi"
       }
     },
@@ -18548,7 +18757,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4183_mortis"
       }
     },
@@ -18611,7 +18820,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_202_demkni"
       }
     },
@@ -18675,7 +18884,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4184_dolris"
       }
     },
@@ -18758,7 +18967,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_473_mberry"
       }
     },
@@ -18849,7 +19058,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_416_zumama"
       }
     },
@@ -18913,7 +19122,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4143_sensi"
       }
     },
@@ -18980,7 +19189,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4139_papyrs"
       }
     },
@@ -19044,7 +19253,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_264_f12yin"
       }
     },
@@ -19108,7 +19317,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4235_thumpy"
       }
     },
@@ -19172,7 +19381,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_457_blitz"
       }
     },
@@ -19235,7 +19444,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_147_shining"
       }
     },
@@ -19303,7 +19512,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_150_snakek"
       }
     },
@@ -19371,7 +19580,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_379_sesa"
       }
     },
@@ -19454,7 +19663,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_469_indigo"
       }
     },
@@ -19523,7 +19732,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_110_deepcl"
       }
     },
@@ -19606,7 +19815,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4109_baslin"
       }
     },
@@ -19669,7 +19878,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4137_udflow"
       }
     },
@@ -19732,7 +19941,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1046_sbell2"
       }
     },
@@ -19821,7 +20030,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1032_excu2"
       }
     },
@@ -19894,7 +20103,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_308_swire"
       }
     },
@@ -19961,7 +20170,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_215_mantic"
       }
     },
@@ -20029,7 +20238,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_378_asbest"
       }
     },
@@ -20097,7 +20306,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4063_quartz"
       }
     },
@@ -20163,7 +20372,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4236_tmslot"
       }
     },
@@ -20252,7 +20461,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_489_serum"
       }
     },
@@ -20319,7 +20528,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_241_panda"
       }
     },
@@ -20386,7 +20595,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_210_stward"
       }
     },
@@ -20453,7 +20662,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_350_surtr"
       }
     },
@@ -20521,7 +20730,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1502_crosly"
       }
     },
@@ -20584,7 +20793,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_158_milu"
       }
     },
@@ -20652,7 +20861,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_2025_shu"
       }
     },
@@ -20725,7 +20934,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4124_iana"
       }
     },
@@ -20794,7 +21003,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_458_rfrost"
       }
     },
@@ -20860,7 +21069,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_193_frostl"
       }
     },
@@ -20923,7 +21132,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4177_brigid"
       }
     },
@@ -20995,7 +21204,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_437_mizuki"
       }
     },
@@ -21061,7 +21270,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1043_leizi2"
       }
     },
@@ -21124,7 +21333,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_263_skadi"
       }
     },
@@ -21213,7 +21422,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_450_necras"
       }
     },
@@ -21296,7 +21505,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_365_aprl"
       }
     },
@@ -21364,7 +21573,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_440_pinecn"
       }
     },
@@ -21428,7 +21637,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4199_makiri"
       }
     },
@@ -21494,7 +21703,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_279_excu"
       }
     },
@@ -21562,7 +21771,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_298_susuro"
       }
     },
@@ -21626,7 +21835,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_245_cello"
       }
     },
@@ -21698,7 +21907,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1047_halo2"
       }
     },
@@ -21762,7 +21971,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_366_acdrop"
       }
     },
@@ -21829,7 +22038,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_415_flint"
       }
     },
@@ -21896,7 +22105,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4247_oxi"
       }
     },
@@ -21962,7 +22171,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4077_palico"
       }
     },
@@ -22026,7 +22235,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_151_myrtle"
       }
     },
@@ -22094,7 +22303,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4164_tecno"
       }
     },
@@ -22160,7 +22369,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_411_tomimi"
       }
     },
@@ -22226,7 +22435,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_2012_typhon"
       }
     },
@@ -22315,7 +22524,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4056_titi"
       }
     },
@@ -22382,7 +22591,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_166_skfire"
       }
     },
@@ -22448,7 +22657,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4213_skybx"
       }
     },
@@ -22511,7 +22720,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_402_tuye"
       }
     },
@@ -22574,7 +22783,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_112_siege"
       }
     },
@@ -22648,7 +22857,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4119_wanqin"
       }
     },
@@ -22721,7 +22930,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_2027_wang"
       }
     },
@@ -22784,7 +22993,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_275_breeze"
       }
     },
@@ -22848,7 +23057,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4098_vvana"
       }
     },
@@ -22916,7 +23125,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4107_vrdant"
       }
     },
@@ -22979,7 +23188,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1019_siege2"
       }
     },
@@ -23062,7 +23271,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1035_wisdel"
       }
     },
@@ -23155,7 +23364,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4226_veen"
       }
     },
@@ -23219,7 +23428,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_261_sddrag"
       }
     },
@@ -23290,7 +23499,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_400_weedy"
       }
     },
@@ -23375,7 +23584,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4081_warmy"
       }
     },
@@ -23451,7 +23660,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4145_ulpia"
       }
     },
@@ -23514,7 +23723,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4224_turdus"
       }
     },
@@ -23578,7 +23787,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_455_nothin"
       }
     },
@@ -23642,7 +23851,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_254_vodfox"
       }
     },
@@ -23706,7 +23915,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_2015_dusk"
       }
     },
@@ -23776,7 +23985,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_336_folivo"
       }
     },
@@ -23844,7 +24053,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_348_ceylon"
       }
     },
@@ -23907,7 +24116,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4151_tinman"
       }
     },
@@ -23975,7 +24184,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_423_blemsh"
       }
     },
@@ -24039,7 +24248,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_492_quercu"
       }
     },
@@ -24106,7 +24315,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_240_wyvern"
       }
     },
@@ -24189,7 +24398,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4214_cairn"
       }
     },
@@ -24253,7 +24462,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4122_grabds"
       }
     },
@@ -24316,7 +24525,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_497_ctable"
       }
     },
@@ -24399,7 +24608,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4051_akkord"
       }
     },
@@ -24463,7 +24672,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1022_flwr2"
       }
     },
@@ -24546,7 +24755,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1041_angel2"
       }
     },
@@ -24629,7 +24838,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4194_rmixer"
       }
     },
@@ -24692,7 +24901,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_274_astesi"
       }
     },
@@ -24759,7 +24968,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_136_hsguma"
       }
     },
@@ -24830,7 +25039,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_135_halo"
       }
     },
@@ -24893,7 +25102,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4170_hdbell"
       }
     },
@@ -24976,7 +25185,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4172_xingzh"
       }
     },
@@ -25044,7 +25253,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4105_almond"
       }
     },
@@ -25115,7 +25324,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_491_humus"
       }
     },
@@ -25179,7 +25388,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_436_whispr"
       }
     },
@@ -25250,7 +25459,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4211_snhunt"
       }
     },
@@ -25313,7 +25522,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_466_qanik"
       }
     },
@@ -25376,7 +25585,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_383_snsant"
       }
     },
@@ -25439,7 +25648,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4052_surfer"
       }
     },
@@ -25506,7 +25715,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_503_rang"
       }
     },
@@ -25570,7 +25779,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_198_blackd"
       }
     },
@@ -25634,7 +25843,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_173_slchan"
       }
     },
@@ -25702,7 +25911,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_345_folnic"
       }
     },
@@ -25769,7 +25978,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_131_flameb"
       }
     },
@@ -25834,7 +26043,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_121_lava"
       }
     },
@@ -25898,7 +26107,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1011_lava2"
       }
     },
@@ -25962,7 +26171,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_337_utage"
       }
     },
@@ -26026,7 +26235,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1048_orchd2"
       }
     },
@@ -26090,7 +26299,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_420_flamtl"
       }
     },
@@ -26179,7 +26388,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1020_reed2"
       }
     },
@@ -26247,7 +26456,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_464_cement"
       }
     },
@@ -26311,7 +26520,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4202_haruka"
       }
     },
@@ -26392,7 +26601,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1014_nearl2"
       }
     },
@@ -26475,7 +26684,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4013_kjera"
       }
     },
@@ -26546,7 +26755,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_496_wildmn"
       }
     },
@@ -26613,7 +26822,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_476_blkngt"
       }
     },
@@ -26679,7 +26888,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_502_nblade"
       }
     },
@@ -26745,7 +26954,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_164_nightm"
       }
     },
@@ -26811,7 +27020,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_141_nights"
       }
     },
@@ -26874,7 +27083,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_179_cgbird"
       }
     },
@@ -26937,7 +27146,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_134_ifrit"
       }
     },
@@ -27001,7 +27210,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4087_ines"
       }
     },
@@ -27065,7 +27274,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_355_ethan"
       }
     },
@@ -27138,7 +27347,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4125_rdoc"
       }
     },
@@ -27225,7 +27434,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_472_pasngr"
       }
     },
@@ -27288,7 +27497,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_155_tiger"
       }
     },
@@ -27351,7 +27560,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_172_svrash"
       }
     },
@@ -27419,7 +27628,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1039_thorn2"
       }
     },
@@ -27482,7 +27691,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4010_etlchi"
       }
     },
@@ -27546,7 +27755,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_498_inside"
       }
     },
@@ -27609,7 +27818,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_143_ghost"
       }
     },
@@ -27673,7 +27882,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4185_amoris"
       }
     },
@@ -27746,7 +27955,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_2026_yu"
       }
     },
@@ -27810,7 +28019,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1015_aglna2"
       }
     },
@@ -27878,7 +28087,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_421_crow"
       }
     },
@@ -27942,7 +28151,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_109_fmout"
       }
     },
@@ -28033,7 +28242,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_430_fartth"
       }
     },
@@ -28096,7 +28305,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_343_tknogi"
       }
     },
@@ -28161,7 +28370,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_283_midn"
       }
     },
@@ -28228,7 +28437,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4219_yukari"
       }
     },
@@ -28292,7 +28501,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4100_caper"
       }
     },
@@ -28360,7 +28569,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4165_ctrail"
       }
     },
@@ -28427,7 +28636,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_219_meteo"
       }
     },
@@ -28491,7 +28700,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_197_poca"
       }
     },
@@ -28555,7 +28764,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1044_hsgma2"
       }
     },
@@ -28619,7 +28828,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_459_tachak"
       }
     },
@@ -28682,7 +28891,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_499_kaitou"
       }
     },
@@ -28750,7 +28959,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4207_branch"
       }
     },
@@ -28816,7 +29025,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_195_glassb"
       }
     },
@@ -28879,7 +29088,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4204_mantra"
       }
     },
@@ -28941,7 +29150,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4000_jnight"
       }
     },
@@ -29030,7 +29239,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4011_lessng"
       }
     },
@@ -29121,7 +29330,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4054_malist"
       }
     },
@@ -29185,7 +29394,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_2024_chyue"
       }
     },
@@ -29249,7 +29458,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1040_blaze2"
       }
     },
@@ -29316,7 +29525,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_333_sidero"
       }
     },
@@ -29405,7 +29614,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1012_skadi2"
       }
     },
@@ -29471,7 +29680,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_1024_hbisc2"
       }
     },
@@ -29537,7 +29746,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4014_lunacu"
       }
     },
@@ -29600,7 +29809,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_278_orchid"
       }
     },
@@ -29675,7 +29884,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4121_zuole"
       }
     },
@@ -29739,7 +29948,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_286_cast3"
       }
     },
@@ -29801,7 +30010,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4188_confes"
       }
     },
@@ -29863,7 +30072,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4093_frston"
       }
     },
@@ -29925,7 +30134,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4227_gallus"
       }
     },
@@ -29987,7 +30196,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_285_medic2"
       }
     },
@@ -30053,7 +30262,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4198_christ"
       }
     },
@@ -30117,7 +30326,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4179_monstr"
       }
     },
@@ -30179,7 +30388,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4136_phonor"
       }
     },
@@ -30241,7 +30450,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_376_therex"
       }
     },
@@ -30303,7 +30512,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_4091_ulika"
       }
     },
@@ -30392,7 +30601,7 @@
       ],
       "source": {
         "kind": "gamedata",
-        "commit": "63c7cec73c3858d0ae913f85cc89af3cef4d744f",
+        "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
         "characterId": "char_113_cqbw"
       }
     }
@@ -30733,6 +30942,7 @@
     "RandomSkinbox_4": "时装回顾展·IV",
     "RandomSkinbox_arkhub_1": "奇象时装回顾展",
     "RandomSkinbox_5": "时装回顾展·V",
+    "RandomSkinbox_arkhub_2": "卫戍时装回顾展",
     "2020recruitment10_1": "α类新年寻访凭证",
     "2020recruitment10_2": "β类新年寻访凭证",
     "2020recruitment10_3": "γ类新年寻访凭证",
@@ -31166,6 +31376,8 @@
     "p_char_4232_hbound": "旅骨的信物",
     "p_char_4245_alga": "奥尔佳的信物",
     "p_char_4169_caledo": "镜匠的信物",
+    "p_char_4240_roland": "罗兰的信物",
+    "p_char_4241_renatu": "初旬的信物",
     "p_char_103_angel": "能天使的信物",
     "p_char_112_siege": "推进之王的信物",
     "p_char_134_ifrit": "伊芙利特的信物",
@@ -31306,6 +31518,7 @@
     "p_char_4247_oxi": "塔露拉的信物",
     "p_char_4244_tocka": "冻河的信物",
     "p_char_4246_dminon": "国度的信物",
+    "p_char_4152_morphs": "莫菲丝的信物",
     "class_p_char_123_fang": "芬的中坚信物",
     "class_p_char_240_wyvern": "香草的中坚信物",
     "class_p_char_192_falco": "翎羽的中坚信物",
@@ -31522,6 +31735,7 @@
     "voucher_full_udflow": "深巡的私人信件",
     "voucher_full_papyrs": "莎草的私人信件",
     "voucher_full_cathy": "凯瑟琳的私人信件",
+    "voucher_full_crosly": "弑君者的私人信件",
     "uni_set_guitar": "火蓝之心家具收藏包",
     "uni_set_pizza": "骑兵与猎人家具收藏包",
     "uni_set_penguin": "喧闹法则家具收藏包",
@@ -31542,6 +31756,7 @@
     "uni_set_HunterInstitute": "生路家具收藏包",
     "uni_set_citizengarden": "太阳甩在身后家具收藏包",
     "uni_set_trainStation": "追迹日落以西家具收藏包",
+    "uni_set_tailorShop": "揭幕者们家具收藏包",
     "uni_set_amiya": "阿米娅的寰宇记忆",
     "ap_item_amiya": "阿米娅的烧烤味饼干",
     "ap_item_chen": "陈的烧烤味饼干",
@@ -31964,6 +32179,7 @@
     "SINGLE_75_0_1_GACHA": "确定性混沌寻访凭证",
     "SINGLE_75_0_1_GACHA_10": "确定性混沌十连寻访凭证",
     "rogue_6_token_bp": "源流样本",
+    "act3autochess_token_chess": "卫戍认证",
     "rogue_6_token_grow": "演化算子",
     "act53side_token_photo": "沿途的点滴",
     "act1arkhub_token_seal": "巡展纪念章",
@@ -31987,10 +32203,13 @@
     "SINGLE_78_0_1_GACHA_10": "海渊巡游十连寻访凭证",
     "act52side_token_scope": "“未来瞻望镜”",
     "act1museum_milestone_point": "积点卡券",
+    "autochess_mission_point": "任务点数",
     "openserver3_point_token": "见习笔记",
     "itempack_material_t1": "罗德岛基础物资补给I",
     "itempack_material_t2": "罗德岛基础物资补给II",
-    "act55side_token_record": "失效的记录"
+    "act46side_token_detector_rep_1": "雪地用多功能探测器",
+    "act55side_token_record": "失效的记录",
+    "act56side_token_gift": "小仙女的赠礼"
   },
   "building": {
     "controlSlotId": "slot_34",
@@ -48220,6 +48439,95 @@
             "buffData": []
           }
         ]
+      },
+      "char_4152_morphs": {
+        "charId": "char_4152_morphs",
+        "maxManpower": 8640000,
+        "buffChar": [
+          {
+            "buffData": [
+              {
+                "buffId": "trade_ord_spd&limit&bd[001]",
+                "cond": {
+                  "phase": "PHASE_0",
+                  "level": 1
+                }
+              },
+              {
+                "buffId": "trade_ord_spd&limit&bd[002]",
+                "cond": {
+                  "phase": "PHASE_2",
+                  "level": 1
+                }
+              }
+            ]
+          },
+          {
+            "buffData": []
+          }
+        ]
+      },
+      "char_4240_roland": {
+        "charId": "char_4240_roland",
+        "maxManpower": 8640000,
+        "buffChar": [
+          {
+            "buffData": [
+              {
+                "buffId": "dorm_rec_all[015]",
+                "cond": {
+                  "phase": "PHASE_0",
+                  "level": 1
+                }
+              },
+              {
+                "buffId": "dorm_rec_all[031]",
+                "cond": {
+                  "phase": "PHASE_2",
+                  "level": 1
+                }
+              }
+            ]
+          },
+          {
+            "buffData": [
+              {
+                "buffId": "meet_spd_notOwned[005]",
+                "cond": {
+                  "phase": "PHASE_2",
+                  "level": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "char_4241_renatu": {
+        "charId": "char_4241_renatu",
+        "maxManpower": 8640000,
+        "buffChar": [
+          {
+            "buffData": [
+              {
+                "buffId": "hire_spd_cost[240]",
+                "cond": {
+                  "phase": "PHASE_0",
+                  "level": 1
+                }
+              },
+              {
+                "buffId": "hire_spd_cost[250]",
+                "cond": {
+                  "phase": "PHASE_2",
+                  "level": 1
+                }
+              }
+            ]
+          },
+          {
+            "buffData": []
+          }
+        ]
       }
     },
     "buffs": {
@@ -53224,6 +53532,36 @@
         "targetGroupSortId": 0,
         "targets": []
       },
+      "trade_ord_spd&limit&bd[001]": {
+        "buffId": "trade_ord_spd&limit&bd[001]",
+        "buffName": "去吧！卡尔顿",
+        "buffIcon": "trading",
+        "skillIcon": "bskill_tra_spd1",
+        "sortId": 4103,
+        "buffColor": "#0075a9",
+        "textColor": "#ffffff",
+        "buffCategory": "OUTPUT",
+        "roomType": "TRADING",
+        "description": "进驻贸易站时，订单获取效率<@cc.vup>+20%</>",
+        "efficiency": 20,
+        "targetGroupSortId": 0,
+        "targets": []
+      },
+      "trade_ord_spd&limit&bd[002]": {
+        "buffId": "trade_ord_spd&limit&bd[002]",
+        "buffName": "去吧！卡尔顿们",
+        "buffIcon": "trading",
+        "skillIcon": "bskill_tra_spd&limit_dream",
+        "sortId": 4104,
+        "buffColor": "#0075a9",
+        "textColor": "#ffffff",
+        "buffCategory": "OUTPUT",
+        "roomType": "TRADING",
+        "description": "进驻贸易站时，订单获取效率<@cc.vup>+25%</>，同时每有1层<$cc.bd_a1_a2><@cc.rem>梦境</></>，则订单获取效率额外<@cc.vup>+3%</>",
+        "efficiency": 25,
+        "targetGroupSortId": 0,
+        "targets": []
+      },
       "trade_ord_spd&cost_P[000]": {
         "buffId": "trade_ord_spd&cost_P[000]",
         "buffName": "恩怨",
@@ -58116,6 +58454,21 @@
         "targetGroupSortId": 0,
         "targets": []
       },
+      "dorm_rec_all[015]": {
+        "buffId": "dorm_rec_all[015]",
+        "buffName": "面面俱到",
+        "buffIcon": "dormitory",
+        "skillIcon": "bskill_dorm_all2",
+        "sortId": 5406,
+        "buffColor": "#21cdcb",
+        "textColor": "#ffffff",
+        "buffCategory": "RECOVERY",
+        "roomType": "DORMITORY",
+        "description": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复<@cc.vup>+0.15</>（同种效果取最高）",
+        "efficiency": 0,
+        "targetGroupSortId": 0,
+        "targets": []
+      },
       "dorm_rec_all[020]": {
         "buffId": "dorm_rec_all[020]",
         "buffName": "冬将军",
@@ -58232,6 +58585,21 @@
         "buffCategory": "RECOVERY",
         "roomType": "DORMITORY",
         "description": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复<@cc.vup>+0.15</>（同种效果取最高）",
+        "efficiency": 0,
+        "targetGroupSortId": 0,
+        "targets": []
+      },
+      "dorm_rec_all[031]": {
+        "buffId": "dorm_rec_all[031]",
+        "buffName": "无微不至",
+        "buffIcon": "dormitory",
+        "skillIcon": "bskill_dorm_all3",
+        "sortId": 5429,
+        "buffColor": "#21cdcb",
+        "textColor": "#ffffff",
+        "buffCategory": "RECOVERY",
+        "roomType": "DORMITORY",
+        "description": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复<@cc.vup>+0.2</>（同种效果取最高）",
         "efficiency": 0,
         "targetGroupSortId": 0,
         "targets": []
@@ -59112,6 +59480,36 @@
         "buffIcon": "hire",
         "skillIcon": "bskill_hire_skgoat4",
         "sortId": 8911,
+        "buffColor": "#565656",
+        "textColor": "#ffffff",
+        "buffCategory": "FUNCTION",
+        "roomType": "HIRE",
+        "description": "进驻人力办公室时，人脉资源的联络速度<@cc.vup>+45%</>，心情每小时消耗<@cc.vdown>+1</>",
+        "efficiency": 45,
+        "targetGroupSortId": 0,
+        "targets": []
+      },
+      "hire_spd_cost[240]": {
+        "buffId": "hire_spd_cost[240]",
+        "buffName": "社会化训练·α",
+        "buffIcon": "hire",
+        "skillIcon": "bskill_hire_skgoat3",
+        "sortId": 8804,
+        "buffColor": "#565656",
+        "textColor": "#ffffff",
+        "buffCategory": "FUNCTION",
+        "roomType": "HIRE",
+        "description": "进驻人力办公室时，人脉资源的联络速度<@cc.vup>+30%</>，心情每小时消耗<@cc.vdown>+1</>",
+        "efficiency": 30,
+        "targetGroupSortId": 0,
+        "targets": []
+      },
+      "hire_spd_cost[250]": {
+        "buffId": "hire_spd_cost[250]",
+        "buffName": "社会化训练·β",
+        "buffIcon": "hire",
+        "skillIcon": "bskill_hire_skgoat4",
+        "sortId": 8805,
         "buffColor": "#565656",
         "textColor": "#ffffff",
         "buffCategory": "FUNCTION",
@@ -60597,6 +60995,21 @@
         "buffIcon": "meeting",
         "skillIcon": "bskill_meet_spdNotOwned1",
         "sortId": 6816,
+        "buffColor": "#dd653f",
+        "textColor": "#ffffff",
+        "buffCategory": "FUNCTION",
+        "roomType": "MEETING",
+        "description": "进驻会客室时，更容易获得线索板上尚未拥有的线索",
+        "efficiency": 0,
+        "targetGroupSortId": 0,
+        "targets": []
+      },
+      "meet_spd_notOwned[005]": {
+        "buffId": "meet_spd_notOwned[005]",
+        "buffName": "茶会邀约",
+        "buffIcon": "meeting",
+        "skillIcon": "bskill_meet_spdNotOwned1",
+        "sortId": 6817,
         "buffColor": "#dd653f",
         "textColor": "#ffffff",
         "buffCategory": "FUNCTION",
@@ -103623,7 +104036,7 @@
           "rarity": 2,
           "themeId": "furni_set_coastCottage",
           "groupId": "furni_set_coastCottage_3",
-          "width": 3,
+          "width": 4,
           "depth": 1,
           "height": 4,
           "comfort": 80,
@@ -139511,6 +139924,582 @@
           "enableRoomType": 4112,
           "quantity": 1
         },
+        "furni_mfsRoom_ceilingDecorPainting_01": {
+          "id": "furni_mfsRoom_ceilingDecorPainting_01",
+          "sortId": 2459,
+          "name": "无言的双月",
+          "iconId": "furni_mfsRoom_ceilingDecorPainting_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "CEILING",
+          "subType": "DECORATION_C",
+          "location": "CEILING",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_4",
+          "width": 14,
+          "depth": 7,
+          "height": 1,
+          "comfort": 275,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "安静得只有双月和云彩的装饰画，被莫菲丝贴在了抬头就能看见的地方。\n莫菲丝望向窗外的双月，让它们光洁的表面长出会一张一合的嘴巴，偶尔找不到说话对象的时候就能消遣它们了。",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_rotatingFloorLamp_01": {
+          "id": "furni_mfsRoom_rotatingFloorLamp_01",
+          "sortId": 2460,
+          "name": "跳舞的卡尔顿",
+          "iconId": "furni_mfsRoom_rotatingFloorLamp_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "DECORATION",
+          "subType": "FLOORLAMP",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_1",
+          "width": 4,
+          "depth": 4,
+          "height": 7,
+          "comfort": 275,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "有好几只卡尔顿在旋转跳舞的落地灯，动起来时莫菲丝总忍不住盯着看很久。\n星星、房屋、闹钟……太中规中矩了！不如让卡尔顿也来凑个热闹？莫菲丝轻轻地打了一个响指。",
+          "obtainApproach": "家具商店限时购买",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_stageBackdrop_01": {
+          "id": "furni_mfsRoom_stageBackdrop_01",
+          "sortId": 2461,
+          "name": "“尖叫登场”",
+          "iconId": "furni_mfsRoom_stageBackdrop_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "DECORATION",
+          "subType": "ENTERTAINMENT",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_1",
+          "width": 8,
+          "depth": 2,
+          "height": 10,
+          "comfort": 375,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "莫菲丝自己搭建的演出舞台。\n一定要适当制造些惊吓，莫菲丝等不及要看到爱丽丝的表情了。探出半个脑袋怎么样？效果还不错嘛！真把她吓哭的话，就把自己的下午茶当做赔礼好了！",
+          "obtainApproach": "家具商店限时购买",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_whiteDogDoll_01": {
+          "id": "furni_mfsRoom_whiteDogDoll_01",
+          "sortId": 2462,
+          "name": "安眠伴随兽趴趴枕",
+          "iconId": "furni_mfsRoom_whiteDogDoll_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "DECORATION",
+          "subType": "ORTHER_D",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_1",
+          "width": 6,
+          "depth": 3,
+          "height": 2,
+          "comfort": 200,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "以安眠伴随兽为原型，可以让人完全陷进去的趴趴枕。\n莫菲丝偶尔会趴在枕头上面阅读童话，再好的造梦师也要不停摄取灵感，只是有些童话并不是那么有趣，让她忍不住睡了一会儿，有什么关系嘛！",
+          "obtainApproach": "家具商店限时购买",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_musicBox_01": {
+          "id": "furni_mfsRoom_musicBox_01",
+          "sortId": 2463,
+          "name": "哄睡的卡尔顿",
+          "iconId": "furni_mfsRoom_musicBox_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "DECORATION",
+          "subType": "INSTRUMENT_D",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_1",
+          "width": 3,
+          "depth": 3,
+          "height": 4,
+          "comfort": 195,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "卡尔顿举着曲谱，准备好为你唱些安眠曲了，扭动发条试试吧。\n莫菲丝隐约记得在睡前有人会为她哼唱安眠曲，但总是等不到她睡着就离开了。要是有能一直为自己唱歌的东西就好了，莫菲丝想。",
+          "obtainApproach": "家具商店限时购买",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_streetLamp_01": {
+          "id": "furni_mfsRoom_streetLamp_01",
+          "sortId": 2464,
+          "name": "“与过去作别”",
+          "iconId": "furni_mfsRoom_streetLamp_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "DECORATION",
+          "subType": "FLOORLAMP",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_4",
+          "width": 4,
+          "depth": 3,
+          "height": 9,
+          "comfort": 265,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "仿照伦蒂尼姆随处可见的路灯设计的落地灯，散发着让人昏昏欲睡的光。\n曾有人把她打扮成一个精致的洋娃娃，希望她成为言听计从的人偶。哼，她才不愿意呢。她解下丝带，把它送给了一盏不会动的路灯。",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_smallStage_01": {
+          "id": "furni_mfsRoom_smallStage_01",
+          "sortId": 2465,
+          "name": "“卡尔顿大战茶壶”",
+          "iconId": "furni_mfsRoom_smallStage_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "DECORATION",
+          "subType": "ENTERTAINMENT",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_1",
+          "width": 8,
+          "depth": 3,
+          "height": 4,
+          "comfort": 290,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "莫菲丝依照最喜欢的故事高潮制作的舞台定格塑像。\n在正式造梦之前，莫菲丝会让卡尔顿还有其他造物伙伴一起排练，确保梦境中的一切都万无一失。作为优秀的造梦师，这当然是必要的工作了！",
+          "obtainApproach": "家具商店限时购买",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_dogHouse_01": {
+          "id": "furni_mfsRoom_dogHouse_01",
+          "sortId": 2466,
+          "name": "斗篷小沙发",
+          "iconId": "furni_mfsRoom_dogHouse_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "DECORATION",
+          "subType": "ORTHER_D",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_2",
+          "width": 4,
+          "depth": 3,
+          "height": 3,
+          "comfort": 210,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "莫菲丝的小沙发，也是卡尔顿偶尔休息的地方。\n柔软的沙发，卡尔顿偶尔也想抢占一下，真是胆大包天。但心情好的时候，莫菲丝也允许这些小家伙和自己挤一挤。",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_ceilinglamp_01": {
+          "id": "furni_mfsRoom_ceilinglamp_01",
+          "sortId": 2467,
+          "name": "“垂眸的星星”",
+          "iconId": "furni_mfsRoom_ceilinglamp_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "CEILINGLAMP",
+          "subType": "NONE",
+          "location": "CEILING",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_2",
+          "width": 5,
+          "depth": 5,
+          "height": 6,
+          "comfort": 185,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "以不会落下的星星为造型灵感制作出的吊灯，一闪一闪照亮夜晚。\n虽然外形让莫菲丝很满意，但打扫起来似乎很麻烦……好在落灰不久后就能神秘地变干净，就像梦城堡里每个走廊和房间一样。",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_mirror_01": {
+          "id": "furni_mfsRoom_mirror_01",
+          "sortId": 2468,
+          "name": "“找到我了吗”",
+          "iconId": "furni_mfsRoom_mirror_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "DECORATION",
+          "subType": "DRESSING",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_2",
+          "width": 3,
+          "depth": 2,
+          "height": 4,
+          "comfort": 160,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "一面已经破碎的镜子，莫菲丝没有修补，谁说破碎就不美了？\n莫菲丝到现在才知道卡尔顿捉迷藏的技巧是和她学会的，那些破碎的、不被人喜欢的角落才是藏身的好去处，但她现在已经不再这么想了。",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_carpet_01": {
+          "id": "furni_mfsRoom_carpet_01",
+          "sortId": 2469,
+          "name": "“安眠脚印”",
+          "iconId": "furni_mfsRoom_carpet_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "CARPET",
+          "subType": "NONE",
+          "location": "CARPET",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_2",
+          "width": 6,
+          "depth": 5,
+          "height": 1,
+          "comfort": 60,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "以安眠伴随兽奔跑留下的脚印形状为灵感编织的地毯。\n要是梦中的朋友真的在床边留下了脚印，那些孩子一定会很惊喜吧！莫菲丝得意地想道——只要不被爱丽丝发现就可以了。",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_bed_01": {
+          "id": "furni_mfsRoom_bed_01",
+          "sortId": 2470,
+          "name": "“前进的小床”",
+          "iconId": "furni_mfsRoom_bed_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "BEDDING",
+          "subType": "NONE",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_3",
+          "width": 9,
+          "depth": 4,
+          "height": 9,
+          "comfort": 560,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "安装了车轮的小床，似乎一直在摇摇晃晃地前进。\n趁孩子们睡着时偷偷给小床装上车轮，他们醒来后发现身处异地也一定很惊喜！被爱丽丝驳回了？因为这可能被当成绑架犯？！",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_smallTable_01": {
+          "id": "furni_mfsRoom_smallTable_01",
+          "sortId": 2471,
+          "name": "“馋嘴一刻”",
+          "iconId": "furni_mfsRoom_smallTable_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "TABLE",
+          "subType": "NONE",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_3",
+          "width": 2,
+          "depth": 2,
+          "height": 4,
+          "comfort": 130,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "放着小饼干的小桌子，莫菲丝喜欢伸手就有零食拿的布置。\n被限制的甜食，完全记不住的礼仪，作为橱窗人偶的要求……这些早都无所谓了！莫菲丝坐在床边，拿起一块饼干，心满意足地放进嘴里。",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_rockingChair_01": {
+          "id": "furni_mfsRoom_rockingChair_01",
+          "sortId": 2472,
+          "name": "月儿弯弯椅",
+          "iconId": "furni_mfsRoom_rockingChair_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "SEATING",
+          "subType": "CHAIR",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_3",
+          "width": 4,
+          "depth": 3,
+          "height": 4,
+          "comfort": 190,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "一张坐下去会自动摇晃的摇椅，躺下后就不想再起身。\n几乎所有第一次躺进椅子的人都会被突然的摇摆吓一跳，只有爱丽丝发现了藏在后面卖力摇椅子的卡尔顿。",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_ceilinglamp_02": {
+          "id": "furni_mfsRoom_ceilinglamp_02",
+          "sortId": 2473,
+          "name": "“落单的星星”",
+          "iconId": "furni_mfsRoom_ceilinglamp_02",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "CEILINGLAMP",
+          "subType": "NONE",
+          "location": "CEILING",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_2",
+          "width": 2,
+          "depth": 2,
+          "height": 3,
+          "comfort": 55,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "造型来源于星星的小吊灯，是莫菲丝为了扩大照明面积设计的灯具。\n在第九次按下开关却依然无法让这只灯泡发光后，莫菲丝还是去请教了工程部的干员们。啊？什么是接触不良？",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_directionSign_01": {
+          "id": "furni_mfsRoom_directionSign_01",
+          "sortId": 2474,
+          "name": "“听谁的？”",
+          "iconId": "furni_mfsRoom_directionSign_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "DECORATION",
+          "subType": "ORTHER_D",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": true,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_3",
+          "width": 2,
+          "depth": 2,
+          "height": 6,
+          "comfort": 155,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "莫菲丝以安眠伴随兽为灵感创造的梦境方向标，静止时伴随兽总是和箭头不同向。\n把这个方向标放在梦里会让更多孩子迷路？也不一定就要走规划好的路吧？那我岂不是白造了那么多有趣的景观了！",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_wallpaper_01": {
+          "id": "furni_mfsRoom_wallpaper_01",
+          "sortId": 2475,
+          "name": "流动梦境",
+          "iconId": "furni_mfsRoom_wallpaper_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "WALLPAPER",
+          "subType": "NONE",
+          "location": "NONE",
+          "category": "WALL",
+          "validOnRotate": false,
+          "enableRotate": false,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_4",
+          "width": 34,
+          "depth": 1,
+          "height": 10,
+          "comfort": 240,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "以莫菲丝最喜欢的蓝色和漩涡元素为灵感绘制的墙纸，没有什么比它更适合代表梦境了。\n夸张吗？太蓝了？“最好的造梦师”不耐心地听着梦城堡众人的反馈，丝毫没有要修改的意思。",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
+        "furni_mfsRoom_floor_01": {
+          "id": "furni_mfsRoom_floor_01",
+          "sortId": 2476,
+          "name": "现实投影",
+          "iconId": "furni_mfsRoom_floor_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "FLOOR",
+          "subType": "NONE",
+          "location": "NONE",
+          "category": "FLOOR",
+          "validOnRotate": false,
+          "enableRotate": false,
+          "rarity": 2,
+          "themeId": "furni_set_mfsRoom",
+          "groupId": "furni_set_mfsRoom_4",
+          "width": 34,
+          "depth": 10,
+          "height": 1,
+          "comfort": 240,
+          "usage": "能够用来装扮宿舍与活动室，提高对应房间的氛围",
+          "description": "莫菲丝想象着梦境投射出的蜿蜒“现实”而打造的地板，可踩上去总是冷冰冰的。\n为什么还要给现实留一点空间啊？好吧，那就先踩在脚下，至于怎么变得暖和一点，一会儿去问问爱丽丝和罗兰他们吧！",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4112,
+          "quantity": 1
+        },
         "furni_oct1st_deckChair_01": {
           "id": "furni_oct1st_deckChair_01",
           "sortId": 9998,
@@ -147991,6 +148980,38 @@
           "enableRoomType": 4144,
           "quantity": 0
         },
+        "furni_terracommericials_hoverPuppet_01": {
+          "id": "furni_terracommericials_hoverPuppet_01",
+          "sortId": 11121,
+          "name": "饰牌《提线》",
+          "iconId": "furni_terracommericials_hoverPuppet_01",
+          "interactType": "NONE",
+          "musicId": "",
+          "type": "WALLDECO",
+          "subType": "PLAQUE",
+          "location": "WALL",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": false,
+          "rarity": 2,
+          "themeId": "",
+          "groupId": "",
+          "width": 4,
+          "depth": 1,
+          "height": 2,
+          "comfort": 75,
+          "usage": "能够用来装扮宿舍、活动室与会客室，可提高前两者的氛围",
+          "description": "木偶戏中，你身在台前还是幕后？",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4144,
+          "quantity": 0
+        },
         "furni_contract_s0_01": {
           "id": "furni_contract_s0_01",
           "sortId": 12001,
@@ -154199,6 +155220,38 @@
           "enableRoomType": 4144,
           "quantity": 0
         },
+        "furni_act3autochess_moneyToy_01": {
+          "id": "furni_act3autochess_moneyToy_01",
+          "sortId": 20017,
+          "name": "“卫戍之光”投币玩偶",
+          "iconId": "furni_act3autochess_moneyToy_01",
+          "interactType": "ANIMATOR",
+          "musicId": "",
+          "type": "INTERACT",
+          "subType": "NONE",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": false,
+          "rarity": 2,
+          "themeId": "",
+          "groupId": "",
+          "width": 3,
+          "depth": 3,
+          "height": 4,
+          "comfort": 300,
+          "usage": "能够用来装扮宿舍、活动室与会客室，可提高前两者的氛围",
+          "description": "按照卫戍协议装备“见钱眼开玩偶”的造型制作出的互动摆件，投入硬币就可以欣赏额外效果。\n无论模拟内外，她始终坚守“有资金就会把事情办好”的准则。",
+          "obtainApproach": "卫戍协议奖励",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4144,
+          "quantity": 0
+        },
         "furni_act79d3_bear_01": {
           "id": "furni_act79d3_bear_01",
           "sortId": 20018,
@@ -154221,6 +155274,38 @@
           "comfort": 300,
           "usage": "能够用来装扮宿舍、活动室与会客室，可提高前两者的氛围",
           "description": "在乌萨斯的行宫里摆放的定制装饰台，启动后会播放美妙而舒缓的舞曲，上面的玩偶也会随着旋律轻轻摇摆。\n他偶尔还会做在大厅里随着音乐起舞的梦，但这已经不会再催生他对过去的思念，反而能让他更坚定向前。",
+          "obtainApproach": "活动获得",
+          "processedProductId": "3401",
+          "processedProductCount": 0,
+          "processedByProductPercentage": 0,
+          "processedByProductGroup": [],
+          "canBeDestroy": false,
+          "isOnly": 1,
+          "enableRoomType": 4144,
+          "quantity": 0
+        },
+        "furni_rogue6_blackTree_01": {
+          "id": "furni_rogue6_blackTree_01",
+          "sortId": 20019,
+          "name": "“橙黄色的美梦”",
+          "iconId": "furni_rogue6_blackTree_01",
+          "interactType": "ANIMATOR",
+          "musicId": "",
+          "type": "INTERACT",
+          "subType": "NONE",
+          "location": "FLOOR",
+          "category": "FURNITURE",
+          "validOnRotate": false,
+          "enableRotate": false,
+          "rarity": 2,
+          "themeId": "",
+          "groupId": "",
+          "width": 7,
+          "depth": 6,
+          "height": 9,
+          "comfort": 300,
+          "usage": "能够用来装扮宿舍、活动室与会客室，可提高前两者的氛围",
+          "description": "这只橙黄色的可爱生物希望能和你玩一次捉迷藏，别担心，找不到她也没关系，她会一直在这里等你。\n至少，大家还可以在梦里相见。",
           "obtainApproach": "活动获得",
           "processedProductId": "3401",
           "processedProductCount": 0,
@@ -175229,6 +176314,150 @@
             "furni_talulahCabin_floor_01"
           ]
         },
+        "furni_set_mfsRoom": {
+          "id": "furni_set_mfsRoom",
+          "enableRoomType": 4112,
+          "sortId": 138,
+          "name": "梦途休憩小屋",
+          "themeType": "EVENT",
+          "desc": "根据莫菲丝描述复现的她打造的梦境小憩房间，所有装饰都按照她的喜好布置。至于别人的看法？她才不在意。",
+          "quickSetup": [
+            {
+              "furnitureId": "furni_mfsRoom_ceilingDecorPainting_01",
+              "pos0": 3,
+              "pos1": 2,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_rotatingFloorLamp_01",
+              "pos0": 0,
+              "pos1": 2,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_stageBackdrop_01",
+              "pos0": 5,
+              "pos1": 0,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_whiteDogDoll_01",
+              "pos0": 6,
+              "pos1": 6,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_musicBox_01",
+              "pos0": 13,
+              "pos1": 5,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_streetLamp_01",
+              "pos0": 13,
+              "pos1": 0,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_smallStage_01",
+              "pos0": 5,
+              "pos1": 2,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_dogHouse_01",
+              "pos0": 21,
+              "pos1": 0,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_ceilinglamp_01",
+              "pos0": 20,
+              "pos1": 4,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_mirror_01",
+              "pos0": 18,
+              "pos1": 4,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_carpet_01",
+              "pos0": 20,
+              "pos1": 4,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_bed_01",
+              "pos0": 25,
+              "pos1": 0,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_smallTable_01",
+              "pos0": 24,
+              "pos1": 4,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_rockingChair_01",
+              "pos0": 24,
+              "pos1": 6,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_ceilinglamp_02",
+              "pos0": 29,
+              "pos1": 5,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_directionSign_01",
+              "pos0": 32,
+              "pos1": 4,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_wallpaper_01",
+              "pos0": 0,
+              "pos1": 0,
+              "dir": 0
+            },
+            {
+              "furnitureId": "furni_mfsRoom_floor_01",
+              "pos0": 0,
+              "pos1": 10,
+              "dir": 0
+            }
+          ],
+          "groups": [
+            "furni_set_mfsRoom_1",
+            "furni_set_mfsRoom_2",
+            "furni_set_mfsRoom_3",
+            "furni_set_mfsRoom_4"
+          ],
+          "furnitures": [
+            "furni_mfsRoom_ceilingDecorPainting_01",
+            "furni_mfsRoom_rotatingFloorLamp_01",
+            "furni_mfsRoom_stageBackdrop_01",
+            "furni_mfsRoom_whiteDogDoll_01",
+            "furni_mfsRoom_musicBox_01",
+            "furni_mfsRoom_streetLamp_01",
+            "furni_mfsRoom_smallStage_01",
+            "furni_mfsRoom_dogHouse_01",
+            "furni_mfsRoom_ceilinglamp_01",
+            "furni_mfsRoom_mirror_01",
+            "furni_mfsRoom_carpet_01",
+            "furni_mfsRoom_bed_01",
+            "furni_mfsRoom_smallTable_01",
+            "furni_mfsRoom_rockingChair_01",
+            "furni_mfsRoom_ceilinglamp_02",
+            "furni_mfsRoom_directionSign_01",
+            "furni_mfsRoom_wallpaper_01",
+            "furni_mfsRoom_floor_01"
+          ]
+        },
         "furniM_set_basicRoom": {
           "id": "furniM_set_basicRoom",
           "enableRoomType": 32,
@@ -184013,6 +185242,64 @@
             "furni_talulahCabin_fireplace_01",
             "furni_talulahCabin_wallpaper_01",
             "furni_talulahCabin_floor_01"
+          ]
+        },
+        "furni_set_mfsRoom_1": {
+          "id": "furni_set_mfsRoom_1",
+          "sortId": 1,
+          "name": "“舞台旋转”",
+          "themeId": "furni_set_mfsRoom",
+          "comfort": 330,
+          "count": 5,
+          "furniture": [
+            "furni_mfsRoom_rotatingFloorLamp_01",
+            "furni_mfsRoom_stageBackdrop_01",
+            "furni_mfsRoom_whiteDogDoll_01",
+            "furni_mfsRoom_musicBox_01",
+            "furni_mfsRoom_smallStage_01"
+          ]
+        },
+        "furni_set_mfsRoom_2": {
+          "id": "furni_set_mfsRoom_2",
+          "sortId": 2,
+          "name": "“星光洒落”",
+          "themeId": "furni_set_mfsRoom",
+          "comfort": 135,
+          "count": 5,
+          "furniture": [
+            "furni_mfsRoom_dogHouse_01",
+            "furni_mfsRoom_ceilinglamp_01",
+            "furni_mfsRoom_mirror_01",
+            "furni_mfsRoom_carpet_01",
+            "furni_mfsRoom_ceilinglamp_02"
+          ]
+        },
+        "furni_set_mfsRoom_3": {
+          "id": "furni_set_mfsRoom_3",
+          "sortId": 3,
+          "name": "“美梦行进”",
+          "themeId": "furni_set_mfsRoom",
+          "comfort": 250,
+          "count": 4,
+          "furniture": [
+            "furni_mfsRoom_bed_01",
+            "furni_mfsRoom_smallTable_01",
+            "furni_mfsRoom_rockingChair_01",
+            "furni_mfsRoom_directionSign_01"
+          ]
+        },
+        "furni_set_mfsRoom_4": {
+          "id": "furni_set_mfsRoom_4",
+          "sortId": 4,
+          "name": "“星梦换影”",
+          "themeId": "furni_set_mfsRoom",
+          "comfort": 225,
+          "count": 4,
+          "furniture": [
+            "furni_mfsRoom_ceilingDecorPainting_01",
+            "furni_mfsRoom_streetLamp_01",
+            "furni_mfsRoom_wallpaper_01",
+            "furni_mfsRoom_floor_01"
           ]
         }
       },

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "provider": "ArknightsUnpacker",
+  "status": "verified",
+  "checkedAt": "2026-12-05T18:40:29.809Z",
+  "receiptSha256": "0fe0a3a1abb831563175a715c1d82c39706f9ca1cf703b92676b2af600a34021",
+  "tool": {
+    "version": "0.1.26",
+    "commit": "1f77eaff55dce67580cbd9a1e8158d791f881388",
+    "workingTreeDirty": true,
+    "decoderVersion": "pc-fbs-161d5e2-normalize-v2",
+    "schemaCommit": "161d5e229916d7193364983396076556fbeaa549",
+    "normalizerSha256": "8d5bfe32d7ab08195101c5e398b2c384b38625fbde65788d9b00add4ccfb96f1"
+  },
+  "localGame": {
+    "dataVersion": "80.0.0",
+    "sourceVersion": "Stream://torappu-data/v080/rel80.0\nChange:129750 on 2026/11/27\nVersionControl:80.0.0",
+    "resourceVersion": "26-11-27-15-08-30-14016618",
+    "activeIndexSha256": "b8f8c81237ef9d45540d7f9e79dbf452e0a5aa513a06e9cd6b6458cbad9263ec"
+  },
+  "mirror": {
+    "repository": "Kengxxiao/ArknightsGameData",
+    "commit": "a4a8be6de10f69f96490c0d3e7282759b8b0941c"
+  },
+  "tables": {
+    "building_data": {
+      "sourceLayer": "base",
+      "sourceSha256": "5d158a4349f220ef239da7bdd199495b170f4542c7f5a9f6a1f8dd9f2c851385",
+      "normalizedSha256": "70ba4b16ea0f4d6aa3d026faa3d45a24a10cdec25cf4b09bba573bea07c433cf",
+      "mirrorSha256": "1dec5fdf023274c5a80f9c4ddacb1af755b1f3f1bda564d784d736ecbdd3ab2b"
+    },
+    "character_table": {
+      "sourceLayer": "base",
+      "sourceSha256": "fef63117d60e37142c59be7e4dac695dc1227b58595b097199815e70eba00e4c",
+      "normalizedSha256": "ca6def50ea2bf38249df861d8d9f9f00138dad206f35dafa8973861090bdf4a9",
+      "mirrorSha256": "2da6efabc403692b2d1275071323b5e3c96173a24df42de6ff3da38a36f099af"
+    },
+    "gamedata_const": {
+      "sourceLayer": "base",
+      "sourceSha256": "dc19f3533febe3546f71793a2380c0e3d32df796872448553e273c2f90c9f6d9",
+      "normalizedSha256": "9aa0144b1c2fe3dd77bec22bfbdb03327d432b7120747a50ff9235d0ef5ed4a0",
+      "mirrorSha256": "5d949a4fc9bafe845482ec3a4009fd5df0b745470bcb3f8d24132827ee17bc0f"
+    },
+    "item_table": {
+      "sourceLayer": "hot",
+      "sourceSha256": "4c00efec5bae706388c3bee9f96d61a49b640305db3067610f59b6a4afeb0c1a",
+      "normalizedSha256": "7df2f13e0dea08c6583d8a3d84db8ce0f6d85fbc864fa074f7ed141cb045688c",
+      "mirrorSha256": "0aa8028f281af93674e2dbe5bf47ed7ede74d92ed5fd3e7c92e6f9b343bc1707"
+    },
+    "data_version": {
+      "sourceLayer": "hot",
+      "sourceSha256": "ba420033f2c1b0a383eaf9f77a656c25635aac00ab57e1dac06f0710239ad460",
+      "normalizedSha256": "53ea696de42ae76f161d4575016d047d491bbc4637e90a8c4b8627e57962cf1b",
+      "mirrorSha256": "53ea696de42ae76f161d4575016d047d491bbc4637e90a8c4b8627e57962cf1b"
+    }
+  },
+  "verification": {
+    "operators": 441,
+    "buffDefinitions": 785,
+    "skillStages": 951,
+    "highestSkills": 774,
+    "terms": 83,
+    "itemNames": 1603,
+    "workshopFormulas": 68,
+    "roomLevels": 34,
+    "buffCategoryMapping": {
+      "1": "FUNCTION",
+      "2": "OUTPUT",
+      "3": "RECOVERY"
+    },
+    "comparedFields": [
+      "Obtainable RIIC operator identities, rarity, profession, level caps and max manpower",
+      "Every slot, phase and level; every known buff field including description, targets and efficiency",
+      "All cc. terms including nested descriptions; all item names",
+      "Room names/counts and each level electricity, staffing and manpower cost",
+      "Workshop formula IDs, product IDs and base byproduct probabilities"
+    ]
+  },
+  "unknownFields": {
+    "buildingRoots": [
+      "recycleData",
+      "recycleRoomConsts",
+      "recycleRoomInputItemDatas",
+      "recycleRoomOutputPoolDatas",
+      "recycleRoomOutputPoolContentDatas"
+    ]
+  },
+  "evidenceBoundary": "Only installed active-manifest PC resources and the pinned mirror were compared. Absent PC building roots remain unverified by extraction and use separately pinned mirror evidence. This does not prove server freshness, decoder correctness, full skill algorithm coverage, live game behavior or agent-platform installation."
+}
