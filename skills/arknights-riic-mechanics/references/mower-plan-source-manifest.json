@@ -1615,5 +1615,523 @@
     "fiammettaInitialMorale": 16,
     "freshnessRechecked": false,
     "gameRuntimeVerified": false
+  },
+  "scheduleReview20261227": {
+    "checkedAt": "2026-12-26T19:34:59+00:00",
+    "scope": "2026-12-27 scheduling and backup rules only. Compared with 721c6c3, all listed files unchanged. Modern default/legacy group selection, current_index, optional scalar overrides, group tasks, single normal shift group and Fiammetta target admission. No device or full scheduler parity claim.",
+    "implementationSource": "721c6c32e972d92814ec0147ed60a27de8ac358d",
+    "mower": {
+      "repository": "ArkMowers/arknights-mower",
+      "branch": "alpha",
+      "commit": "50e58583e6b5c23c02973de1f103d3747c330152",
+      "files": [
+        {
+          "path": "arknights_mower/solvers/base_schedule.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/solvers/base_schedule.py",
+          "bytes": 1315147,
+          "sha256": "e64e87c37e13cc0c4483a604f0e4e93662dd72d2306c4844d284d62fe71c2034"
+        },
+        {
+          "path": "arknights_mower/utils/operators.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/operators.py",
+          "bytes": 177655,
+          "sha256": "282da2d4109e598b4eb74a284b4b3277f4da09c1c2c11a1b65a4b5eb0239b2be"
+        },
+        {
+          "path": "arknights_mower/utils/scheduler_task.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/scheduler_task.py",
+          "bytes": 171831,
+          "sha256": "e1a195e891def75be183a2308e807e138f27edb348ecf6a14a7918ef4243bcbf"
+        },
+        {
+          "path": "arknights_mower/utils/replacement_check.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/replacement_check.py",
+          "bytes": 26436,
+          "sha256": "9344531a86c5bd7f2ec5d4c49a0c519ba37f8b100b171f94c668911f9b02b933"
+        },
+        {
+          "path": "arknights_mower/utils/config/plan.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/config/plan.py",
+          "bytes": 19013,
+          "sha256": "d93b8acb2f93e9d3a960345dedb1188fa950a59c7d6a6bc6d017b0e6956491d8"
+        },
+        {
+          "path": "arknights_mower/utils/config/plan_advanced.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/config/plan_advanced.py",
+          "bytes": 1857,
+          "sha256": "5bbed0fbbb94974af62d7fd65a118039a7b972abdf9dd7b981f3b42bff0a2dfb"
+        },
+        {
+          "path": "arknights_mower/utils/config/conf.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/config/conf.py",
+          "bytes": 58772,
+          "sha256": "20d33a2d268a4667001a1970b3fefa38c39a2cc23fc3259c6f0140fc3c622ed2"
+        },
+        {
+          "path": "arknights_mower/utils/logic_expression.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/logic_expression.py",
+          "bytes": 2542,
+          "sha256": "d6dcb3dfb1cf9a9e8b2ad550c3a2b70fade0fe0fab59cf65fecdee0f99ff3d81"
+        },
+        {
+          "path": "arknights_mower/utils/backup_validation.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/backup_validation.py",
+          "bytes": 23222,
+          "sha256": "d567e4e3cfd3aa87d82a53a3e59265f961845ac13a7029d447389bcba5d506ac"
+        },
+        {
+          "path": "arknights_mower/utils/backup_groups.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/backup_groups.py",
+          "bytes": 5439,
+          "sha256": "09ff5bc2e8dfd92ad3d9596f0fec5a5c6e4aa22fc7b7f98710030472e2f72097"
+        },
+        {
+          "path": "arknights_mower/utils/plan.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/plan.py",
+          "bytes": 13679,
+          "sha256": "29ca9bb9d362dd08622d7b9c640847e48e119346d034692906ecf8953428b85a"
+        },
+        {
+          "path": "arknights_mower/utils/group_recovery.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/group_recovery.py",
+          "bytes": 17686,
+          "sha256": "eb0c172a5ef2b5a16a7ea9b1e31c6a11c1d2dbc43ee30993b5b50fe7feb88fc4"
+        },
+        {
+          "path": "arknights_mower/utils/recovery_execution.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/recovery_execution.py",
+          "bytes": 4830,
+          "sha256": "9c5d23487010558f5ac24c709a14d14817b239c238651b7d030835f4dfb9c8f9"
+        },
+        {
+          "path": "arknights_mower/utils/retained_recovery.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/retained_recovery.py",
+          "bytes": 11722,
+          "sha256": "b8c86ae6e35e48e66d693ce91769cf346af2f4820eb837151530431a374f74ea"
+        },
+        {
+          "path": "arknights_mower/utils/urgent_recovery.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/urgent_recovery.py",
+          "bytes": 8987,
+          "sha256": "25a97f7b2c1935c3232482a8db0d69637ac097381d7e4cb90ba5e94c9fd58715"
+        },
+        {
+          "path": "arknights_mower/utils/replacement_coordination.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/replacement_coordination.py",
+          "bytes": 25086,
+          "sha256": "c874a73a5d75bb7279c2e7ffa9ae3890906f042a2766405fa74b178d0e2dbed3"
+        },
+        {
+          "path": "arknights_mower/tests/replacement_check_tests.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/tests/replacement_check_tests.py",
+          "bytes": 38593,
+          "sha256": "1ba92c213d5ea389b4a9b70b97372327c3b68eecfa72f2e06c3414a5e46928ac"
+        },
+        {
+          "path": "arknights_mower/tests/replacement_check_dispatch_tests.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/tests/replacement_check_dispatch_tests.py",
+          "bytes": 8428,
+          "sha256": "bee06736ee642cf82f86f304d2524e207331e4b3d9f2317f9c68608ed0a91894"
+        },
+        {
+          "path": "arknights_mower/tests/group_shift_confirmation_tests.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/tests/group_shift_confirmation_tests.py",
+          "bytes": 45683,
+          "sha256": "19a3d25b5217313e477662e77c9c88e2d67c1dbebc657c2f9e57391396d9d5d5"
+        },
+        {
+          "path": "arknights_mower/tests/logic_expression_tests.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/tests/logic_expression_tests.py",
+          "bytes": 3209,
+          "sha256": "0e5042d1d396de554f3a46a9343d23eac878d1f723adb0fb43dde9bf7b1e8e13"
+        },
+        {
+          "path": "arknights_mower/utils/resting_correction.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/resting_correction.py",
+          "bytes": 30335,
+          "sha256": "243499ec42b3f022f8e26eeaa29ee5b13030a84b892d1c156ae48358ae3d611e"
+        },
+        {
+          "path": "arknights_mower/utils/dorm_candidates.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/dorm_candidates.py",
+          "bytes": 21882,
+          "sha256": "0072e47a8274a05808c300946956da5c5444f87d51cfd9c8d42e2a10e2e43620"
+        },
+        {
+          "path": "arknights_mower/utils/resting_priority.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/resting_priority.py",
+          "bytes": 13018,
+          "sha256": "1bf42480ce012ec196bc5c5b24cf3a45cfdc4fd54dc2c9a3630717876b511e74"
+        },
+        {
+          "path": "arknights_mower/utils/backup_group_tasks.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/backup_group_tasks.py",
+          "bytes": 8343,
+          "sha256": "707d2be6833c8a807ce1cff78d5c388c67d142679deb86d11f33b5fde6f6baea"
+        },
+        {
+          "path": "arknights_mower/tests/backup_group_exclusion_tests.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/tests/backup_group_exclusion_tests.py",
+          "bytes": 10033,
+          "sha256": "da1d41cbc045f6f85851892dcbdfcf665232e6a13256d3c0858a5504c05349e7"
+        },
+        {
+          "path": "arknights_mower/tests/backup_group_task_tests.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/tests/backup_group_task_tests.py",
+          "bytes": 13059,
+          "sha256": "940f02d6e230509fa9b185670ace031ccad83f5a9968c0c4b2395d0593376822"
+        },
+        {
+          "path": "arknights_mower/tests/fiammetta_noop_tests.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/tests/fiammetta_noop_tests.py",
+          "bytes": 8444,
+          "sha256": "a9de70852458830ccedcbda0b7f77fb3d6e6d4ed7583b7eb693a14fea28cb74c"
+        },
+        {
+          "path": "arknights_mower/tests/single_resting_group_tests.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/tests/single_resting_group_tests.py",
+          "bytes": 23898,
+          "sha256": "740899934ab8aceca8b23bd8ddbb65ec46b64bbe1a18f2f62d015a1fff661a09"
+        },
+        {
+          "path": "ui/src/riic/vendor/scheduler/backupGroups.ts",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/ui/src/riic/vendor/scheduler/backupGroups.ts",
+          "bytes": 4693,
+          "sha256": "bdaa78ca07f72247183b96bd268022c26af802685be1d617928ec87093fd27ce"
+        },
+        {
+          "path": "ui/src/riic/vendor/scheduler/mowerFiammetta.ts",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/ui/src/riic/vendor/scheduler/mowerFiammetta.ts",
+          "bytes": 4825,
+          "sha256": "f7ba1c449ad5f833145c0d548cac4dbf226e76cbc72ac5483d1edb8ca09ae99d"
+        },
+        {
+          "path": "ui/src/riic/vendor/scheduler/mowerSourceRuntime.ts",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/ui/src/riic/vendor/scheduler/mowerSourceRuntime.ts",
+          "bytes": 106397,
+          "sha256": "c5ccc44939a4b412b446f2de8ec7233c63d0c23314c775df25d3998f2c4a6e07"
+        }
+      ]
+    },
+    "mowerRecycle": {
+      "branch": "alpha",
+      "commit": "50e58583e6b5c23c02973de1f103d3747c330152",
+      "scope": "Freshness reference after upstream note archival. No new in-game recycle measurement.",
+      "files": [
+        {
+          "path": "arknights_mower/solvers/base_schedule.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/solvers/base_schedule.py",
+          "bytes": 1315147,
+          "sha256": "e64e87c37e13cc0c4483a604f0e4e93662dd72d2306c4844d284d62fe71c2034"
+        },
+        {
+          "path": "arknights_mower/utils/config/conf.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/config/conf.py",
+          "bytes": 58772,
+          "sha256": "20d33a2d268a4667001a1970b3fefa38c39a2cc23fc3259c6f0140fc3c622ed2"
+        },
+        {
+          "path": "arknights_mower/utils/operators.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/operators.py",
+          "bytes": 177655,
+          "sha256": "282da2d4109e598b4eb74a284b4b3277f4da09c1c2c11a1b65a4b5eb0239b2be"
+        },
+        {
+          "path": "ui/src/components/PlanEditor.vue",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/ui/src/components/PlanEditor.vue",
+          "bytes": 34860,
+          "sha256": "44c415c487701f5664f8cd730a486be3ec318835bb041b5f7db54e369ea3e91c"
+        },
+        {
+          "path": "arknights_mower/tests/recycle_station_tests.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/tests/recycle_station_tests.py",
+          "bytes": 13357,
+          "sha256": "382dbb6e45bad5963d09f410fd4a32a5b773c19dd18bcc412f84ca3a16f73c3e"
+        },
+        {
+          "path": ".agents/notes/implemented/feature/2026-10-08-recycle-station-selection.zh.md",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/.agents/notes/implemented/feature/2026-10-08-recycle-station-selection.zh.md",
+          "bytes": 5184,
+          "sha256": "a7cfce23df5df5f3dbd07e6c879b222ab2c3dc6e81daab5c8ab69776eb5e1272"
+        },
+        {
+          "path": ".agents/notes/archived/simplification/2026-10-10-recycle-material-collection.zh.md",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/.agents/notes/archived/simplification/2026-10-10-recycle-material-collection.zh.md",
+          "bytes": 1967,
+          "sha256": "66bba6643e44d3eea32bdea60dc2eed03054de204db06f055a665e581c7b1e0f"
+        },
+        {
+          "path": "arknights_mower/utils/qrcode.py",
+          "url": "https://raw.githubusercontent.com/ArkMowers/arknights-mower/50e58583e6b5c23c02973de1f103d3747c330152/arknights_mower/utils/qrcode.py",
+          "bytes": 5739,
+          "sha256": "bbc651da3714dda1419bcd63c29db937d5e689ce47503f65a576345e17983147"
+        }
+      ]
+    },
+    "wholeNativeRuntimeParity": false,
+    "gameRuntimeVerified": false,
+    "sourceComparison": {
+      "checkedAt": "2026-12-26T18:59:08.878Z",
+      "scope": "Only listed public data and pages. No Mower, local game, deployment, device or simulated schedule checks.",
+      "freshnessInputSha256": "8804713914e5871f519bd375dbb6c890499ebe512d9f440033a3f41f0033437a",
+      "gameData": {
+        "old": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
+        "observed": "947d8064edd40d0b0174d6cb87525d5153944d84",
+        "version": "Stream://torappu-data/v080/rel80.0\nChange:130719 on 2026/12/08\nVersionControl:80.4.0",
+        "sha256": {
+          "building_data.json": "325752f688665a23b4f0ee9e736b95633b5df2c3330b677831e11456330ca018",
+          "character_table.json": "2da6efabc403692b2d1275071323b5e3c96173a24df42de6ff3da38a36f099af",
+          "gamedata_const.json": "120ea8e630523fbc98dd30542302c640fbb8c5abd9f6a7beb791ca7d72843623",
+          "item_table.json": "55f5229edd799debac15a95e80d4173e44d4065458dcd09ed67ce997e4a573ca",
+          "data_version.txt": "e9bfd32f4341c93fe1c8d2b06e5b6e9799637a0fbb09a07ede8e5b9c6d8cdeb9"
+        },
+        "buildingAdded": {
+          "customData.furnitures": [
+            "furni_act80d4_balloons_01",
+            "furni_act80d4_docCake_01",
+            "furni_act80d4_rabbitsLight_01"
+          ],
+          "musicData.musicDatas": [
+            "bgm_bg_rogue_6"
+          ]
+        },
+        "constantsChanges": {
+          "dataVersion": [
+            "80.0.0",
+            "80.4.0"
+          ],
+          "resPrefVersion": [
+            "80d0d0",
+            "80d4d0"
+          ]
+        },
+        "itemChanges": {
+          "apSupplies": {
+            "added": [
+              "ap_supply_lt_120_2026_7",
+              "ap_supply_lt_120_2027_1"
+            ]
+          },
+          "fullPotentialCharacters": {
+            "added": [
+              "char_4163_rosesa"
+            ]
+          },
+          "itemPackInfos": {
+            "added": [
+              "itempack_stickers_amiya2026"
+            ]
+          },
+          "items": {
+            "added": [
+              "2027recruitment10_1",
+              "2027recruitment10_2",
+              "2027recruitment10_3",
+              "act47side_token_bottle_rep_1",
+              "ap_supply_lt_120_2026_7",
+              "ap_supply_lt_120_2027_1",
+              "itempack_stickers_amiya2026",
+              "uni_set_shipRoom",
+              "voucher_full_rosesa"
+            ],
+            "stageDropListChanged": [
+              "30011",
+              "30012",
+              "30021",
+              "30022",
+              "30031",
+              "30033",
+              "30041",
+              "30051",
+              "30052",
+              "30061",
+              "30062",
+              "31023",
+              "31033",
+              "act47side_token_bottle"
+            ]
+          },
+          "uniCollectionInfo": {
+            "added": [
+              "uni_set_shipRoom"
+            ]
+          },
+          "uniqueInfo": {
+            "added": [
+              "char_002_amiya@sale#21",
+              "char_4132_ascln@sale#21",
+              "char_4133_logos@sale#21",
+              "char_4213_skybx@epoque#62",
+              "furni_act80d4_balloons_01",
+              "furni_act80d4_docCake_01",
+              "furni_act80d4_rabbitsLight_01"
+            ]
+          }
+        },
+        "unchanged": {
+          "operators": 441,
+          "buffDefinitions": 785,
+          "highestSkills": 774,
+          "skillStages": 951,
+          "terms": 83
+        },
+        "effect": "No change to characters, RIIC skills, terms, formulas, operator or facility parameters or existing item names. New items unused by RIIC. No relevant input change for same rosters."
+      },
+      "toolbox": {
+        "version": "2.5.0",
+        "oldMap": "334647cd",
+        "map": "573c4c4c",
+        "mapSha256": "63ec1364433d1e9c0bf947d668ef467685ec2e930b115d179a94db0ddc2b69f5",
+        "matchingSha256": {
+          "building": "004c6c4a4c535101f88abe4263e93cb646a7f8d49565a16d876e823e441bbe4b",
+          "character": "2a96ef181528e2600552ba6871c1cced917951d509078cccf918799437b941f8",
+          "cnBuilding": "5c245e35cfb798efeb14ed32510a3779a55aea0fdd251a5a1cb022334fcfdf4c",
+          "cnCharacter": "1a5106f608b6741a311154108f81900633b64c7ed03ad95b67ddddae7270e996",
+          "cnTerm": "6e73afb4db62a17ca5c2d583320734b6a0599c26e50a4742d86214a1a82dac86"
+        }
+      },
+      "prts": {
+        "rawRevisionsSha256": "763b014f1ebf2f0ddef919aa07eb922125dcfc02fafb37cee64f96324b74a38c",
+        "matchedStages": 15,
+        "pages": [
+          {
+            "title": "奥尔佳",
+            "old": 447205,
+            "revision": 447205
+          },
+          {
+            "title": "初旬",
+            "old": 457324,
+            "revision": 458446,
+            "url": "https://prts.wiki/w/%E5%88%9D%E6%97%AC?oldid=458446",
+            "responseSha256": "8ff68e449d2ad58d5db8f8d9c32568c38b4a3a01d356e80b6667e3c994b66267",
+            "sameWikiSection": true,
+            "previousRenderedTableMatch": true,
+            "matchedStages": [
+              "hire_spd_cost[240]",
+              "hire_spd_cost[250]"
+            ],
+            "sectionSha256": "82252410021a347f21cffbd8c6e099b068cba702734a2ca49ffbd1bd55ff7f1e"
+          },
+          {
+            "title": "德·托莱多",
+            "old": 443366,
+            "revision": 443366
+          },
+          {
+            "title": "冻河",
+            "old": 451285,
+            "revision": 458377,
+            "url": "https://prts.wiki/w/%E5%86%BB%E6%B2%B3?oldid=458377",
+            "responseSha256": "d1f59d81d8f5c169e0f8cc6b9860544471e72bd16759f965bbf77475d7d5b1e8",
+            "sameWikiSection": true,
+            "previousRenderedTableMatch": true,
+            "matchedStages": [
+              "trade_ord_spd&share[100]",
+              "trade_ord_spd&share[110]",
+              "dorm_rec_all&unfull[100]"
+            ],
+            "sectionSha256": "74f4ff58cf9a8e51e54ad7c8225669f295240238a5a67f2721cea539923569f7"
+          },
+          {
+            "title": "国度",
+            "old": 451416,
+            "revision": 451416
+          },
+          {
+            "title": "镜匠",
+            "old": 447206,
+            "revision": 447206
+          },
+          {
+            "title": "克莱门莎",
+            "old": 451712,
+            "revision": 451712
+          },
+          {
+            "title": "旅骨",
+            "old": 447397,
+            "revision": 447397
+          },
+          {
+            "title": "罗兰",
+            "old": 456434,
+            "revision": 458453,
+            "url": "https://prts.wiki/w/%E7%BD%97%E5%85%B0?oldid=458453",
+            "responseSha256": "49c4bd3535d76cc3fa939d96b5c522dbc97e6d7230166e5e404f889fd430defb",
+            "sameWikiSection": true,
+            "previousRenderedTableMatch": true,
+            "matchedStages": [
+              "dorm_rec_all[015]",
+              "dorm_rec_all[031]",
+              "meet_spd_notOwned[005]"
+            ],
+            "sectionSha256": "dc1bb3a201078f02fa492ed8ec7f07b82c276300d3522c634043e419e9a62524"
+          },
+          {
+            "title": "莫菲丝",
+            "old": 457418,
+            "revision": 460008,
+            "url": "https://prts.wiki/w/%E8%8E%AB%E8%8F%B2%E4%B8%9D?oldid=460008",
+            "responseSha256": "249e6ce678b26617ff7a083c1af874fd25c94406b2f2109f2fb2e69da3c1a164",
+            "sameWikiSection": true,
+            "previousRenderedTableMatch": false,
+            "matchedStages": [
+              "trade_ord_spd&limit&bd[001]",
+              "trade_ord_spd&limit&bd[002]"
+            ],
+            "sectionSha256": "5b41554dd1b186686316faa102f606f8b407e15e7f3f935303fa9275a6d2a0f2",
+            "note": "Rendered dream tooltip now adds 可影响去吧！卡尔顿们相关技能, already present in v080.0 terms and src/engine/tradeConditionalRules.ts."
+          },
+          {
+            "title": "塔露拉",
+            "old": 451080,
+            "revision": 451080
+          },
+          {
+            "title": "行铃",
+            "old": 450488,
+            "revision": 450488
+          },
+          {
+            "title": "罗德岛基建/回收站",
+            "old": 441026,
+            "revision": 448621,
+            "url": "https://prts.wiki/w/%E7%BD%97%E5%BE%B7%E5%B2%9B%E5%9F%BA%E5%BB%BA%2F%E5%9B%9E%E6%94%B6%E7%AB%99?oldid=448621",
+            "responseSha256": "26670a6c1a8a4d330337609f94f59fa0a60b8f8d32cdb31fa4a9886fd99e5e23",
+            "note": "Expanded room notes including pauses at full storage. Existing values match: 100/100/120%, +1% per worker, 48h, 5/10/10 storage, L3 +50%, 96h limit for further input. No feed or pause simulation tested."
+          },
+          {
+            "title": "承曦格雷伊",
+            "old": 434889,
+            "revision": 446420,
+            "url": "https://prts.wiki/w/承曦格雷伊?oldid=446420",
+            "responseSha256": "228170c8dc2df6d260a9410d9be683557bdb20afd0a8b7e30999608ee30b5e47",
+            "sameWikiSection": false,
+            "previousRenderedTableMatch": null,
+            "matchedStages": [
+              "power_rec_drone[000]",
+              "power_count[000]"
+            ],
+            "note": "Page now gives IDs, sort, room, icon and description, same skill names and unlock stages."
+          },
+          {
+            "title": "歌蕾蒂娅",
+            "old": 434933,
+            "revision": 446468,
+            "url": "https://prts.wiki/w/歌蕾蒂娅?oldid=446468",
+            "responseSha256": "5b5f36ea1c880935617c0801f6b15a69e9f86e3bd660f4ed6939f915a6e1e5c7",
+            "sameWikiSection": false,
+            "previousRenderedTableMatch": null,
+            "matchedStages": [
+              "control_mp_aegir1[000]",
+              "control_mp_aegir2[000]",
+              "control_mp_aegir2[010]"
+            ],
+            "note": "Page now gives IDs, sort, room, icon and description, same skill names and unlock stages."
+          }
+        ]
+      }
+    }
   }
 }

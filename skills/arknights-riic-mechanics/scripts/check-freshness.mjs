@@ -72,14 +72,15 @@ export async function checkFreshness() {
   const game = read('gamedata-source-manifest.json')
   const update = read('logistics-update-manifest.json')
   const plan = read('mower-plan-source-manifest.json')
-  const planSource = plan.latestMechanicsImport?.mower ?? plan.mower
+  const planSource = plan.scheduleReview20261227?.mower ?? plan.latestMechanicsImport?.mower ?? plan.mower
+  const recycleSource = plan.scheduleReview20261227?.mowerRecycle ?? update.mowerRecycle
   const checks = [
     ['gameData', () => githubSnapshot('gameData', 'Kengxxiao/ArknightsGameData', 'master', game.commit,
       Object.entries(game.sources).map(([name, source]) => ({ path: name, ...source })))],
     ['toolbox', () => toolboxSnapshot(update.toolbox)],
     ['prts', () => prtsSnapshot([...update.prts, update.prtsRecycle, ...plan.prts])],
-    ['mowerRecycle', () => githubSnapshot('mowerRecycle', 'ArkMowers/arknights-mower', update.mowerRecycle.branch,
-      update.mowerRecycle.commit, update.mowerRecycle.files)],
+    ['mowerRecycle', () => githubSnapshot('mowerRecycle', 'ArkMowers/arknights-mower', recycleSource.branch,
+      recycleSource.commit, recycleSource.files)],
     ['mowerPlanCompatibility', () => githubSnapshot('mowerPlanCompatibility', planSource.repository, planSource.branch,
       planSource.commit, planSource.files)]
   ]

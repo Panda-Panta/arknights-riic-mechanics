@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "algorithm": "SHA-256",
-  "packageSha256": "ec010719d14c1cd96492541c83a1b9a70ac173ed42ba19afc8817531ab06bd6c",
+  "packageSha256": "a43c3475171b4e28aed30ca48ea069012792628fa54abcc5013612f92340f8d6",
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 7963,
-      "sha256": "ba3b988cd3b8c4fe45b07c30a1b04071a158d5b837222939c39818878b466848"
+      "bytes": 8323,
+      "sha256": "e84397b4ae5ab11b1751774d135277c31c5ed6bd2555a95f6dcbb84c0f73ba8a"
     },
     {
       "path": "agents/openai.yaml",
@@ -30,8 +30,8 @@
     },
     {
       "path": "references/coverage.md",
-      "bytes": 30270,
-      "sha256": "b184fd9e5865b2c4e70d4f96e1a1732fd8911ff02c5a07546fd2ad8010a6ec21"
+      "bytes": 30759,
+      "sha256": "b8786035c51b6b0b59dd7b59b4a5095e73087e99e646515c2c6780f4b17f3003"
     },
     {
       "path": "references/facilities.md",
@@ -40,8 +40,8 @@
     },
     {
       "path": "references/freshness.md",
-      "bytes": 7212,
-      "sha256": "ebc9a2c304bce96172e80bd495b8e65522bed3eaec36544b290680509cab7221"
+      "bytes": 8293,
+      "sha256": "844a0cf23bb5008a98764c1c5ae48d7f91e02085286d96e5dc31c9ff3a9c6369"
     },
     {
       "path": "references/gamedata-source-manifest.json",
@@ -60,13 +60,13 @@
     },
     {
       "path": "references/mower-plan-compatibility.md",
-      "bytes": 25514,
-      "sha256": "a1b0e1337bcd7380d95b6224289f004145469533eb0697121f92715f6674e7eb"
+      "bytes": 28156,
+      "sha256": "3eda47f38e61068d97e211a1ef419a6d34aa816832958b1890b8921d6f32fe21"
     },
     {
       "path": "references/mower-plan-source-manifest.json",
-      "bytes": 103123,
-      "sha256": "7f4fab47842cc565f8944869a970dba729e1a9a50c9372c766c63d01e9b6af22"
+      "bytes": 128872,
+      "sha256": "4193dbaae8231245d769175e4ccca791c2f0dc1f5ee4a9db40cd3ab3f2c928ea"
     },
     {
       "path": "references/new-operators-v078.md",
@@ -95,8 +95,8 @@
     },
     {
       "path": "references/simulation.md",
-      "bytes": 65090,
-      "sha256": "ef00c1cdcce0c4837b484b4e9cb5ffe7bf282b98f954b8c61d559ca7e736c6c0"
+      "bytes": 66362,
+      "sha256": "44723fc215447e48758abc7fdec111144a62afa0f955bdb9de279a5cbd20fa62"
     },
     {
       "path": "references/taxonomy.md",
@@ -115,8 +115,8 @@
     },
     {
       "path": "scripts/check-freshness.mjs",
-      "bytes": 7185,
-      "sha256": "3e86bf9af4bc55dab784b72589743e6313f70e2f39ccd174a2aa227b946c1084"
+      "bytes": 7294,
+      "sha256": "b90990bd13251282680a6463516a3cd3a6b323a2ce63cc4a1c9edceaf2d14033"
     },
     {
       "path": "scripts/query.mjs",
@@ -125,8 +125,8 @@
     },
     {
       "path": "scripts/validate.mjs",
-      "bytes": 10643,
-      "sha256": "de1ec339987dd309ed4ea665d90a743bc796625029b777cdeb7b066d5c312b64"
+      "bytes": 11362,
+      "sha256": "6b9d17a96d28c9e5d4e271885183d92b07aad73256dab579dd5ebf16a29defb1"
     }
   ]
 }

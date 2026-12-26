@@ -7,6 +7,8 @@ description: 查询、核对或实现明日方舟后勤技能、效率、心情�
 
 ## 使用方法
 
+核对副表或换班时，先读[当前排班规则](references/mower-plan-compatibility.md)和[模拟范围](references/simulation.md)。2026-12-27 核对了 Mower alpha 的并行分组、强制上班、充能目标和副表策略。旧日期段落按当时版本解读。公开来源变更及离线目录版本见[时效记录](references/freshness.md)。
+
 遇到游戏更新、查询最新干员或固定目录查不到代号时，先在计算器主工程的上一级 `Arknights` 目录定位同级 `ArknightsUnpacker`，用它读取当前安装的国服 PC 游戏。提取、按练度查询以及与公开版本核对的步骤见[本机查询](references/freshness.md#用同级-arknightsunpacker-查询最新干员)。已有目录可用于查询指定历史版本。
 
 1. 先分清机制查询、已有排班收益计算和自动生成排班。已有排班可直接计算收益；独立收益搜索按用户选项比较调整，保存原输入并保留已配置的跑单候补，不要求先自动生成，也不静默套入自动生成的候补重选规则。涉及本地代码时再确认分支、数据版本与工作区范围。发布或导入前按 [freshness.md](references/freshness.md) 检查最新来源；联网失败时只使用固定离线快照并标注日期，不能宣称已经确认最新。

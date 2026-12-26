@@ -2,6 +2,10 @@
 
 独立的后勤技能资料与机制核验工具。国服 v080 / 80.0.0 目录收录 441 名干员、785 个 buff 定义、951 条解锁阶段、774 个独立技能槽及 83 条术语。
 
+## 2026-12-27 Mower 排班与副表
+
+[当前规则](skills/arknights-riic-mechanics/references/mower-plan-compatibility.md)涵盖并行副表分组、互斥、强制上班、借调与正常轮休、充能目标、宿舍与无人机覆盖。新增[模拟限制](skills/arknights-riic-mechanics/references/simulation.md)和[来源对照](skills/arknights-riic-mechanics/references/freshness.md)。Mower 关联的 36 个文件固定至 alpha `50e5858`。公开 80.4.0 在隔离目录重新生成，441 名干员技能均未变，原离线目录仍保留 v080 / 80.0.0。GameData 文件和 PRTS 部分修订有变化，整体时效状态为 `stale`。
+
 ## 2026-12-06 三名新干员
 
 新增莫菲丝、初旬、罗兰的完整技能。可通过计算器同级的 ArknightsUnpacker 读取当前安装的国服 PC 游戏，再与固定公开来源核对。离线检索支持查看爱丽丝提供梦境、莫菲丝精二在贸易站受益的双向关系。[本机查询步骤](skills/arknights-riic-mechanics/references/freshness.md) · [数值与阶段](skills/arknights-riic-mechanics/references/new-operators-v080.md)。
