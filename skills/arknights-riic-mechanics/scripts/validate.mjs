@@ -121,6 +121,16 @@ export function validateSkill(root = skillRoot, { verifyManifest = true } = {}) 
   }
   assert(update.prtsRecycle?.revision > 0 && /^[a-f0-9]{64}$/.test(update.prtsRecycle.responseSha256 ?? ''), 'Recycle PRTS provenance missing')
   assert(update.mowerRecycle?.branch === 'alpha' && /^[a-f0-9]{40}$/.test(update.mowerRecycle.commit ?? '') && update.mowerRecycle.files?.length > 0, 'Mower recycle provenance missing')
+  const review = json(root, 'references/mower-plan-source-manifest.json').scheduleReview20261227
+  for (const source of [review?.mower, review?.mowerRecycle]) {
+    assert(source?.branch === 'alpha' && /^[a-f0-9]{40}$/.test(source.commit) && source.files?.length, 'Mower scheduling snapshot missing')
+    const paths = new Set()
+    for (const file of source.files) {
+      assert(file.path && !paths.has(file.path) && file.url === `https://raw.githubusercontent.com/ArkMowers/arknights-mower/${source.commit}/${file.path}`, 'Invalid Mower source path')
+      assert(Number.isInteger(file.bytes) && file.bytes > 0 && /^[a-f0-9]{64}$/.test(file.sha256), 'Invalid Mower source hash')
+      paths.add(file.path)
+    }
+  }
   const ui = fs.readFileSync(path.join(root, 'agents/openai.yaml'), 'utf8')
   const fields = [...ui.matchAll(/^  (display_name|short_description|default_prompt): "([^"\n]+)"$/gm)]
   assert(fields.length === 3, 'openai.yaml must contain three quoted interface strings')
